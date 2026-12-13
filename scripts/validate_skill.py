@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import re
+from collections import Counter
 from pathlib import Path
 
 
@@ -188,7 +189,7 @@ def validate_model_cards(root: Path) -> list[str]:
                 f"SKILL.md duplicates the catalog link to references/{filename}"
             )
 
-    categories = [category for _, category in EXPECTED_MODELS.values()]
+    categories = Counter(category for _, category in EXPECTED_MODELS.values())
     if (
         len(catalog_text.splitlines()) > 100
         and "## Contents\n" not in catalog_text
@@ -201,7 +202,7 @@ def validate_model_cards(root: Path) -> list[str]:
         "Communication": 2,
     }
     for category, expected_count in expected_counts.items():
-        count = categories.count(category)
+        count = categories[category]
         if count != expected_count:
             errors.append(
                 f"manifest category {category!r} has {count} cards; "

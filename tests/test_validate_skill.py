@@ -45,6 +45,13 @@ class ValidatorTests(unittest.TestCase):
                 f"{name}.md contains a forbidden term" for name in "aabb"
             ])
 
+    def test_category_count_uses_the_manifest(self) -> None:
+        from unittest.mock import patch
+
+        with patch.dict(VALIDATOR.EXPECTED_MODELS, {"extra.md": ("Extra", "Decision making")}):
+            errors = VALIDATOR.validate_model_cards(PROJECT_ROOT)
+        self.assertIn("manifest category 'Decision making' has 13 cards; expected 12", errors)
+
     def test_current_project_is_valid(self) -> None:
         self.assertEqual(VALIDATOR.validate_project(PROJECT_ROOT), [])
 
