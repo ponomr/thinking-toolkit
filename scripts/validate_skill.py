@@ -227,6 +227,7 @@ LOCALIZED_DOC_FILES = {"README.md", "README.ru.md", "README.zh.md"}
 
 def validate_links(root: Path) -> list[str]:
     errors: list[str] = []
+    resolved_root = root.resolve()
     link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
     for path in project_text_files(root):
         if path.suffix != ".md":
@@ -244,7 +245,7 @@ def validate_links(root: Path) -> list[str]:
                 continue
             file_part = target.split("#", 1)[0]
             resolved = (path.parent / file_part).resolve()
-            if not resolved.is_relative_to(root.resolve()) or not resolved.exists():
+            if not resolved.is_relative_to(resolved_root) or not resolved.exists():
                 errors.append(
                     f"{path.relative_to(root)} has an unresolved link: {target}"
                 )
