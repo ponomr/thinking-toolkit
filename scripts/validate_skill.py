@@ -145,6 +145,10 @@ def validate_agent_metadata(metadata_path: Path) -> list[str]:
     return errors
 
 
+def _needs_contents(text: str) -> bool:
+    return len(text.splitlines()) > 100 and "## Contents\n" not in text
+
+
 def validate_model_cards(root: Path) -> list[str]:
     errors: list[str] = []
     references = root / "references"
@@ -173,7 +177,7 @@ def validate_model_cards(root: Path) -> list[str]:
             errors.append(f"{path.relative_to(root)} has an unexpected title")
         if f"**Category:** {category}" not in text:
             errors.append(f"{path.relative_to(root)} has an unexpected category")
-        if len(text.splitlines()) > 100 and "## Contents\n" not in text:
+        if _needs_contents(text):
             errors.append(
                 f"{path.relative_to(root)} exceeds 100 lines without a contents section"
             )
@@ -190,10 +194,7 @@ def validate_model_cards(root: Path) -> list[str]:
             )
 
     categories = Counter(category for _, category in EXPECTED_MODELS.values())
-    if (
-        len(catalog_text.splitlines()) > 100
-        and "## Contents\n" not in catalog_text
-    ):
+    if _needs_contents(catalog_text):
         errors.append("references/catalog.md exceeds 100 lines without a contents section")
     expected_counts = {
         "Decision making": 12,
