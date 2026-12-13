@@ -254,6 +254,7 @@ def validate_links(root: Path) -> list[str]:
 
 def validate_project_text(root: Path, forbidden_terms: list[str]) -> list[str]:
     errors: list[str] = []
+    folded_terms = [term.casefold() for term in forbidden_terms]
     url_pattern = re.compile(r"\b(?:https?://|www\.)", re.IGNORECASE)
     cyrillic_pattern = re.compile(r"[\u0400-\u04ff]")
     placeholder_pattern = re.compile(r"\bT" + r"ODO\b|\[T" + r"ODO", re.IGNORECASE)
@@ -271,8 +272,8 @@ def validate_project_text(root: Path, forbidden_terms: list[str]) -> list[str]:
         if placeholder_pattern.search(text):
             errors.append(f"{relative} contains a placeholder marker")
         lowered = text.casefold()
-        for term in forbidden_terms:
-            if term.casefold() in lowered:
+        for term in folded_terms:
+            if term in lowered:
                 errors.append(f"{relative} contains a forbidden term")
     return errors
 
