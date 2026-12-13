@@ -75,3 +75,12 @@ largest file is scripts/validate_skill.py. Count cycles in local Python imports.
 | Count model categories in one pass | 25 | 402 | 0 | 0 |
 | Apply one contents threshold to cards and catalog | 26 | 403 | 0 | 0 |
 | Let the copy fixture own temporary directory cleanup | 27 | 403 | 0 | 0 |
+
+## Review against f90c774
+
+Only the validator, its tests and this document changed. Public validator
+signatures and diagnostic ordering are preserved. The private contents check
+has two callers. No installer, update, verification or release rule changed.
+The resulting archive SHA-256 matches the original after each step.
+
+`bfdbccea5cb756c4e1a707e4940871e9526d1de66c43b85bcde6f3908becac4c`
