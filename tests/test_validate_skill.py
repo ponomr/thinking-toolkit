@@ -26,6 +26,16 @@ class ValidatorTests(unittest.TestCase):
         )
         return copied
 
+    def test_link_targets_keep_fragments_in_diagnostics(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            (root / "page.md").write_text(
+                "[ok](page.md#local) [bad](../outside.md#remote)", encoding="utf-8"
+            )
+            self.assertEqual(VALIDATOR.validate_links(root), [
+                "page.md has an unresolved link: ../outside.md#remote"
+            ])
+
     def test_current_project_is_valid(self) -> None:
         self.assertEqual(VALIDATOR.validate_project(PROJECT_ROOT), [])
 
