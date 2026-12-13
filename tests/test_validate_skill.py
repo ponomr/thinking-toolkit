@@ -36,6 +36,15 @@ class ValidatorTests(unittest.TestCase):
                 "page.md has an unresolved link: ../outside.md#remote"
             ])
 
+    def test_term_matches_preserve_duplicates_and_file_order(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            for filename in ("b.md", "a.md"):
+                (root / filename).write_text("Sample", encoding="utf-8")
+            self.assertEqual(VALIDATOR.validate_project_text(root, ["SAMPLE", "sample"]), [
+                f"{name}.md contains a forbidden term" for name in "aabb"
+            ])
+
     def test_current_project_is_valid(self) -> None:
         self.assertEqual(VALIDATOR.validate_project(PROJECT_ROOT), [])
 
