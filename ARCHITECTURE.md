@@ -73,3 +73,4 @@ largest file is scripts/validate_skill.py. Count cycles in local Python imports.
 | Resolve the project root once per link scan | 23 | 400 | 0 | 0 |
 | Fold forbidden terms once per project scan | 24 | 401 | 0 | 0 |
 | Count model categories in one pass | 25 | 402 | 0 | 0 |
+| Apply one contents threshold to cards and catalog | 26 | 403 | 0 | 0 |

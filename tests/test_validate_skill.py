@@ -52,6 +52,17 @@ class ValidatorTests(unittest.TestCase):
             errors = VALIDATOR.validate_model_cards(PROJECT_ROOT)
         self.assertIn("manifest category 'Decision making' has 13 cards; expected 12", errors)
 
+    def test_card_and_catalog_have_the_same_contents_threshold(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary:
+            copied = self.copy_project(Path(temporary))
+            for name in ("catalog.md", "inversion.md"):
+                path = copied / "references" / name
+                for count in (100, 101):
+                    path.write_text("line\n" * count, encoding="utf-8")
+                    errors = VALIDATOR.validate_model_cards(copied)
+                    message = f"references/{name} exceeds 100 lines without a contents section"
+                    self.assertEqual(message in errors, count > 100)
+
     def test_current_project_is_valid(self) -> None:
         self.assertEqual(VALIDATOR.validate_project(PROJECT_ROOT), [])
 
