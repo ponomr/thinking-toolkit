@@ -5,6 +5,7 @@ from __future__ import annotations
 
 import argparse
 import re
+from collections import Counter
 from pathlib import Path
 
 
@@ -152,6 +153,10 @@ def validate_agent_metadata(metadata_path: Path) -> list[str]:
     return errors
 
 
+def _needs_contents(text: str) -> bool:
+    return len(text.splitlines()) > 100 and "## Contents\n" not in text
+
+
 def validate_model_cards(root: Path) -> list[str]:
     errors: list[str] = []
     references = root / "references"
@@ -181,7 +186,7 @@ def validate_model_cards(root: Path) -> list[str]:
             errors.append(f"{path.relative_to(root)} has an unexpected title")
         if f"**Category:** {category}" not in text:
             errors.append(f"{path.relative_to(root)} has an unexpected category")
-        if len(text.splitlines()) > 100 and "## Contents\n" not in text:
+        if _needs_contents(text):
             errors.append(
                 f"{path.relative_to(root)} exceeds 100 lines without a contents section"
             )
@@ -197,11 +202,8 @@ def validate_model_cards(root: Path) -> list[str]:
                 f"SKILL.md duplicates the catalog link to references/{filename}"
             )
 
-    categories = [category for _, category in EXPECTED_MODELS.values()]
-    if (
-        len(catalog_text.splitlines()) > 100
-        and "## Contents\n" not in catalog_text
-    ):
+    categories = Counter(category for _, category in EXPECTED_MODELS.values())
+    if _needs_contents(catalog_text):
         errors.append("references/catalog.md exceeds 100 lines without a contents section")
     expected_counts = {
         "Decision making": 12,
@@ -210,7 +212,7 @@ def validate_model_cards(root: Path) -> list[str]:
         "Communication": 2,
     }
     for category, expected_count in expected_counts.items():
-        count = categories.count(category)
+        count = categories[category]
         if count != expected_count:
             errors.append(
                 f"manifest category {category!r} has {count} cards; "
@@ -283,6 +285,7 @@ LOCALIZED_DOC_FILES = {"README.md", "README.ru.md", "README.zh.md"}
 
 def validate_links(root: Path) -> list[str]:
     errors: list[str] = []
+    resolved_root = root.resolve()
     link_pattern = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
     for path in project_text_files(root):
         if path.suffix != ".md":
@@ -300,7 +303,7 @@ def validate_links(root: Path) -> list[str]:
                 continue
             file_part = target.split("#", 1)[0]
             resolved = (path.parent / file_part).resolve()
-            if not resolved.is_relative_to(root.resolve()) or not resolved.exists():
+            if not resolved.is_relative_to(resolved_root) or not resolved.exists():
                 errors.append(
                     f"{path.relative_to(root)} has an unresolved link: {target}"
                 )
@@ -309,6 +312,7 @@ def validate_links(root: Path) -> list[str]:
 
 def validate_project_text(root: Path, forbidden_terms: list[str]) -> list[str]:
     errors: list[str] = []
+    folded_terms = [term.casefold() for term in forbidden_terms]
     url_pattern = re.compile(r"\b(?:https?://|www\.)", re.IGNORECASE)
     cyrillic_pattern = re.compile(r"[\u0400-\u04ff]")
     placeholder_pattern = re.compile(r"\bT" + r"ODO\b|\[T" + r"ODO", re.IGNORECASE)
@@ -326,8 +330,8 @@ def validate_project_text(root: Path, forbidden_terms: list[str]) -> list[str]:
         if placeholder_pattern.search(text):
             errors.append(f"{relative} contains a placeholder marker")
         lowered = text.casefold()
-        for term in forbidden_terms:
-            if term.casefold() in lowered:
+        for term in folded_terms:
+            if term in lowered:
                 errors.append(f"{relative} contains a forbidden term")
     return errors
 
