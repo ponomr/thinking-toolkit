@@ -15,18 +15,23 @@ flowchart LR
   Installer --> Payload
   Updater --> VerifiedRelease
   Payload --> Skill
-  Skill --> Catalog
+  Skill --> Catalog[Model index]
+  Skill --> Selection
+  Skill --> Combinations
   Skill --> Logic
   Catalog --> Cards
+  Selection --> Cards
 ```
 
 ## Modules
 
 | Module | Owns | Depends on |
 |---|---|---|
-| SKILL.md | Routing and application | references/catalog.md and logic guides |
-| references/catalog.md | Card selection | 31 standalone Markdown cards |
-| references/*.md except catalog | Procedures and examples | No executable imports |
+| SKILL.md | Routing by request type and application | Model index, selection guides, combinations and logic guides |
+| references/catalog.md | Model index: names and aliases for named requests | 31 standalone Markdown cards |
+| references/selection.md, references/selection/*.md | Automatic selection, one guide per category | 31 standalone Markdown cards |
+| references/combinations.md | Optional multi-model sequences | Cards it names |
+| references/*.md cards | Procedures and examples | No executable imports |
 | logic/overview.md | Review, fix and solve modes | formal-validity.md, induction.md and fallacies.md |
 | logic/formal-validity.md | Deductive validity | Local instructions |
 | logic/induction.md | Evidence and generalization | Local instructions |
@@ -35,6 +40,7 @@ flowchart LR
 | install.sh | Copy installation | Shell utilities and local payload |
 | update.py | Verification, comparison, upgrade and rollback | Python standard library, gh and release assets |
 | scripts/validate_skill.py | Repository invariants | Python standard library and checkout |
+| scripts/measure_context.py | Prescribed-read footprint for evaluation | Python standard library and checkout |
 | scripts/build_release.py | Deterministic archive and checksum | VERSION, payload, standard library and CLI preflight |
 | tests/test_validate_skill.py | Validator regression cases | Validator and temporary copies |
 | tests/test_release_tools.py | Archive, update and rollback checks | Builder functions, updater and simulated release commands |
