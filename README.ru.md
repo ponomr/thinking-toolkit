@@ -62,9 +62,8 @@ toolkit вызван явно, но метод не указан, агент о�
 Для названной модели агент читает `references/catalog.md` и её карточку.
 Для подбора — `references/selection.md`, нужную группу и выбранную карточку.
 `/logic` направляется сразу в `logic/overview.md`; рецепты сочетаний читаются
-только для необходимой последовательности. В разрабатываемом payload 1.2.0
-все 31 карточка и процедуры логики сохранены; команды установки ниже указывают
-на последнюю опубликованную версию.
+только для необходимой последовательности. В версии 1.2.0
+все 31 карточка и процедуры логики сохранены.
 
 Без доступа к файлам передайте `SKILL.md`, затем запрошенные по маршруту файлы.
 Для названной модели нужны индекс и карточка; для подбора — файл выбора,
@@ -175,12 +174,12 @@ CLI, OpenClaw и другие среды со SKILL.md. Установка — �
 ### Рекомендуемый способ: проверенный релиз
 
 ```bash
-gh release download v1.1.1 --repo ponomr/thinking-toolkit \
-  --pattern 'thinking-toolkit-v1.1.1.tar.gz' --pattern SHA256SUMS
-gh release verify v1.1.1 --repo ponomr/thinking-toolkit
-gh release verify-asset v1.1.1 thinking-toolkit-v1.1.1.tar.gz \
+gh release download v1.2.0 --repo ponomr/thinking-toolkit \
+  --pattern 'thinking-toolkit-v1.2.0.tar.gz' --pattern SHA256SUMS
+gh release verify v1.2.0 --repo ponomr/thinking-toolkit
+gh release verify-asset v1.2.0 thinking-toolkit-v1.2.0.tar.gz \
   --repo ponomr/thinking-toolkit
-tar -xzf thinking-toolkit-v1.1.1.tar.gz
+tar -xzf thinking-toolkit-v1.2.0.tar.gz
 ./thinking-toolkit/install.sh
 ```
 

@@ -155,7 +155,7 @@ update removes it.
 
 ## Routing-only optimization
 
-The 1.2.0 development change preserves all cards and logic files. Names and
+The 1.2.0 release preserves all cards and logic files. Names and
 aliases live in `references/catalog.md`; selection cues and contrast rules live
 in the category guides; combinations are optional. New routing files remain
 inside `references/`, so recursive release/install/update behavior still applies.
