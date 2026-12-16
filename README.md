@@ -61,8 +61,7 @@ Named models and aliases use `references/catalog.md`, then one card. Automatic
 selection uses `references/selection.md`, one category guide, and the selected
 card. `/logic` goes directly to `logic/overview.md`. Combination recipes are
 loaded only for a needed sequence. The 31 cards and logic procedures are
-unchanged in the 1.2.0 development payload; released installation commands below
-still point to the last published version.
+unchanged in 1.2.0.
 
 Without file access, paste `SKILL.md` and provide the next file requested by the
 route. For a named model, provide the index and selected card; for automatic
@@ -173,12 +172,12 @@ copied payload from a fixed, immutable release.
 ### Recommended: verified release
 
 ```bash
-gh release download v1.1.1 --repo ponomr/thinking-toolkit \
-  --pattern 'thinking-toolkit-v1.1.1.tar.gz' --pattern SHA256SUMS
-gh release verify v1.1.1 --repo ponomr/thinking-toolkit
-gh release verify-asset v1.1.1 thinking-toolkit-v1.1.1.tar.gz \
+gh release download v1.2.0 --repo ponomr/thinking-toolkit \
+  --pattern 'thinking-toolkit-v1.2.0.tar.gz' --pattern SHA256SUMS
+gh release verify v1.2.0 --repo ponomr/thinking-toolkit
+gh release verify-asset v1.2.0 thinking-toolkit-v1.2.0.tar.gz \
   --repo ponomr/thinking-toolkit
-tar -xzf thinking-toolkit-v1.1.1.tar.gz
+tar -xzf thinking-toolkit-v1.2.0.tar.gz
 ./thinking-toolkit/install.sh
 ```
 

@@ -47,8 +47,8 @@ Thinking Toolkit 为智能体提供明确且可复用的思维流程。当你需
 
 指定模型或别名时，只读取 `references/catalog.md` 和对应卡片。自动选择时，
 读取 `references/selection.md`、相关类别指南和所选卡片。`/logic` 直接进入
-`logic/overview.md`；仅在确有需要时加载组合配方。开发中的 1.2.0 载荷保留了
-全部 31 张卡片及逻辑流程；下方安装命令仍指向最近已发布的版本。
+`logic/overview.md`；仅在确有需要时加载组合配方。1.2.0 版本保留了
+全部 31 张卡片及逻辑流程。
 
 没有文件访问能力时，先粘贴 `SKILL.md`，再按路由提供所需文件，并保留文件名。
 指定模型需要索引和卡片；自动选择需要选择入口、相关指南和卡片；`/logic`
@@ -148,12 +148,12 @@ investigation*（仅选择必要阶段）——并附有
 ### 推荐方式：验证发布版本
 
 ```bash
-gh release download v1.1.1 --repo ponomr/thinking-toolkit \
-  --pattern 'thinking-toolkit-v1.1.1.tar.gz' --pattern SHA256SUMS
-gh release verify v1.1.1 --repo ponomr/thinking-toolkit
-gh release verify-asset v1.1.1 thinking-toolkit-v1.1.1.tar.gz \
+gh release download v1.2.0 --repo ponomr/thinking-toolkit \
+  --pattern 'thinking-toolkit-v1.2.0.tar.gz' --pattern SHA256SUMS
+gh release verify v1.2.0 --repo ponomr/thinking-toolkit
+gh release verify-asset v1.2.0 thinking-toolkit-v1.2.0.tar.gz \
   --repo ponomr/thinking-toolkit
-tar -xzf thinking-toolkit-v1.1.1.tar.gz
+tar -xzf thinking-toolkit-v1.2.0.tar.gz
 ./thinking-toolkit/install.sh
 ```
 
