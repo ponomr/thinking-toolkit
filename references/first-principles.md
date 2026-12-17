@@ -42,7 +42,10 @@ an inherited form.
 5. Reduce the problem to essential outcomes, functions, resources, and limits.
 6. Rebuild several solution approaches from those fundamentals.
 7. Reintroduce practical constraints deliberately rather than unconsciously.
-8. Compare the rebuilt approaches with the existing solution and test the most
+8. Compare the rebuilt approaches with the existing solution. Identify the
+   simplest option that achieves the desired outcome and meets the hard
+   constraints. For each added complication, ask what it accomplishes and
+   whether that benefit justifies the added cost or effort. Test the most
    important novel assumption.
 
 ## Guiding Questions
