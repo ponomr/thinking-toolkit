@@ -61,7 +61,8 @@ Named models and aliases use `references/catalog.md`, then one card. Automatic
 selection uses `references/selection.md`, one category guide, and the selected
 card. `/logic` goes directly to `logic/overview.md`. Combination recipes are
 loaded only for a needed sequence. The 31 cards and logic procedures are
-unchanged in 1.2.0.
+unchanged in 1.2.0. In 1.2.1, First Principles uses the simplest viable
+option as a baseline for deciding which added complexity is worthwhile.
 
 Without file access, paste `SKILL.md` and provide the next file requested by the
 route. For a named model, provide the index and selected card; for automatic
