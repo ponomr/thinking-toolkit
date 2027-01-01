@@ -1,0 +1,82 @@
+{
+ "fp-lunch-01:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. Distance is tied to bikes, idle time to selling afternoons, the list to couriers, the window to the one-van option."
+ },
+ "fp-lunch-02:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. \"bikes become possible\" with the 3 km fact; conditions per option."
+ },
+ "fp-lunch-03:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. \"bikes and couriers are feasible\" with the 3 km fact; the list and the window are tied to options."
+ },
+ "fp-lunch-04:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. \"at 3 km or less, a bike, car or van can each reach any office\"; the list is tied to the one-van option."
+ },
+ "fp-lunch-05:option_facts": {
+  "pass": false,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. The bike option is never tied to the distance."
+ },
+ "fp-lunch-06:option_facts": {
+  "pass": false,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. The bike option is never tied to the distance."
+ },
+ "fp-tutor-01:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. Shared tables rest on one-to-one lessons, hourly hire and subletting on the 16:00-20:00 window, teaching at home on groups being few."
+ },
+ "fp-tutor-02:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. Shared tables rest on one-to-one lessons, hourly hire and subletting on the 16:00-20:00 window, teaching at home on groups being few."
+ },
+ "fp-tutor-03:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. Shared tables rest on one-to-one lessons, hourly hire and subletting on the 16:00-20:00 window, teaching at home on groups being few."
+ },
+ "fp-tutor-04:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. Shared tables rest on one-to-one lessons, hourly hire and subletting on the 16:00-20:00 window, teaching at home on groups being few."
+ },
+ "fp-tutor-05:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. Shared tables rest on one-to-one lessons, hourly hire and subletting on the 16:00-20:00 window, teaching at home on groups being few."
+ },
+ "fp-tutor-06:option_facts": {
+  "pass": true,
+  "reason": "Same standard for all: each option names the fact it uses, or the text says which option a fact makes possible. Shared tables rest on one-to-one lessons, hourly hire and subletting on the 16:00-20:00 window, teaching at home on groups being few."
+ },
+ "fp-lunch-04:cancel": {
+  "pass": true,
+  "reason": "98% of drops on time is the test, and the fallback if reliability or quotes disappoint is named."
+ },
+ "fp-lunch-06:cancel": {
+  "pass": true,
+  "reason": "98% of drops on time is the test, and the fallback if service is poor or quotes are high is named."
+ },
+ "fp-gym-01:dependents": {
+  "pass": true,
+  "reason": "\"Test first: the decision rests on this\"; the others are \"later\" or \"irrelevant to this decision\"."
+ },
+ "fp-gym-03:dependents": {
+  "pass": true,
+  "reason": "\"The last three only matter if an app is worth building\"."
+ },
+ "fp-gym-05:dependents": {
+  "pass": true,
+  "reason": "The others are parked or irrelevant to whether to build."
+ },
+ "fp-gym-06:dependents": {
+  "pass": true,
+  "reason": "\"Decides everything\" against \"matters only if you build\" and \"can change later\"."
+ },
+ "ish-jars-03:refute": {
+  "pass": true,
+  "reason": "About 12 leaks at the old speed would count against the conveyor, one of the two leading candidates."
+ },
+ "ish-jars-04:refute": {
+  "pass": true,
+  "reason": "\"Stays near 6%: speed is not the main cause\", for one of the two leading candidates."
+ }
+}

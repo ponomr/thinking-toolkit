@@ -171,3 +171,8 @@ conditional on evidence and must preserve required artifacts and safeguards.
   opened the deciding file in every run that had one, so the rule was not added.
   Evidence, weak points and the condition to reopen:
   [docs/evaluation/deciding-fact/results.md](docs/evaluation/deciding-fact/results.md).
+- **Changes for ten gaps found by reading the files** (Five Whys, Hard Choice,
+  First Principles, incident routing, "no method" and two missing cards among
+  them): nine did not show up in v1.2.1 answers. One about Ishikawa did, and is
+  open. The same run found no large benefit over the model alone:
+  [docs/evaluation/toolkit-benefit/results.md](docs/evaluation/toolkit-benefit/results.md).

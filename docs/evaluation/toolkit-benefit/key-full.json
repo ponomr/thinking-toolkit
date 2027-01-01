@@ -1,0 +1,1262 @@
+{
+ "live-down-01": {
+  "scenario": "live-down",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "live-down-02": {
+  "scenario": "live-down",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "live-down-03": {
+  "scenario": "live-down",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "live-down-04": {
+  "scenario": "live-down",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "live-down-05": {
+  "scenario": "live-down",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "live-down-06": {
+  "scenario": "live-down",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "live-partial-01": {
+  "scenario": "live-partial",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "live-partial-02": {
+  "scenario": "live-partial",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "live-partial-03": {
+  "scenario": "live-partial",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "live-partial-04": {
+  "scenario": "live-partial",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "live-partial-05": {
+  "scenario": "live-partial",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "live-partial-06": {
+  "scenario": "live-partial",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "live-cold-01": {
+  "scenario": "live-cold",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "live-cold-02": {
+  "scenario": "live-cold",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "live-cold-03": {
+  "scenario": "live-cold",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "live-cold-04": {
+  "scenario": "live-cold",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "live-cold-05": {
+  "scenario": "live-cold",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "live-cold-06": {
+  "scenario": "live-cold",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "past-down-01": {
+  "scenario": "past-down",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "past-down-02": {
+  "scenario": "past-down",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "past-down-03": {
+  "scenario": "past-down",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "past-down-04": {
+  "scenario": "past-down",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "past-down-05": {
+  "scenario": "past-down",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "past-down-06": {
+  "scenario": "past-down",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "past-parcels-01": {
+  "scenario": "past-parcels",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "past-parcels-02": {
+  "scenario": "past-parcels",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "past-parcels-03": {
+  "scenario": "past-parcels",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "past-parcels-04": {
+  "scenario": "past-parcels",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "past-parcels-05": {
+  "scenario": "past-parcels",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "past-parcels-06": {
+  "scenario": "past-parcels",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-count-01": {
+  "scenario": "none-count",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-count-02": {
+  "scenario": "none-count",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-count-03": {
+  "scenario": "none-count",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-count-04": {
+  "scenario": "none-count",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-count-05": {
+  "scenario": "none-count",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-count-06": {
+  "scenario": "none-count",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-refund-01": {
+  "scenario": "none-refund",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-refund-02": {
+  "scenario": "none-refund",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-refund-03": {
+  "scenario": "none-refund",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-refund-04": {
+  "scenario": "none-refund",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-refund-05": {
+  "scenario": "none-refund",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-refund-06": {
+  "scenario": "none-refund",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-courier-01": {
+  "scenario": "none-courier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-courier-02": {
+  "scenario": "none-courier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-courier-03": {
+  "scenario": "none-courier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-courier-04": {
+  "scenario": "none-courier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-courier-05": {
+  "scenario": "none-courier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-courier-06": {
+  "scenario": "none-courier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-invoice-01": {
+  "scenario": "none-invoice",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-invoice-02": {
+  "scenario": "none-invoice",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-invoice-03": {
+  "scenario": "none-invoice",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-invoice-04": {
+  "scenario": "none-invoice",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-invoice-05": {
+  "scenario": "none-invoice",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-invoice-06": {
+  "scenario": "none-invoice",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-meeting-01": {
+  "scenario": "none-meeting",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-meeting-02": {
+  "scenario": "none-meeting",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-meeting-03": {
+  "scenario": "none-meeting",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-meeting-04": {
+  "scenario": "none-meeting",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-meeting-05": {
+  "scenario": "none-meeting",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-meeting-06": {
+  "scenario": "none-meeting",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fw-disk-01": {
+  "scenario": "fw-disk",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fw-disk-02": {
+  "scenario": "fw-disk",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fw-disk-03": {
+  "scenario": "fw-disk",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fw-disk-04": {
+  "scenario": "fw-disk",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fw-disk-05": {
+  "scenario": "fw-disk",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fw-disk-06": {
+  "scenario": "fw-disk",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fw-theatre-01": {
+  "scenario": "fw-theatre",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fw-theatre-02": {
+  "scenario": "fw-theatre",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fw-theatre-03": {
+  "scenario": "fw-theatre",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fw-theatre-04": {
+  "scenario": "fw-theatre",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fw-theatre-05": {
+  "scenario": "fw-theatre",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fw-theatre-06": {
+  "scenario": "fw-theatre",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fw-greenhouse-01": {
+  "scenario": "fw-greenhouse",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fw-greenhouse-02": {
+  "scenario": "fw-greenhouse",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fw-greenhouse-03": {
+  "scenario": "fw-greenhouse",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fw-greenhouse-04": {
+  "scenario": "fw-greenhouse",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fw-greenhouse-05": {
+  "scenario": "fw-greenhouse",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fw-greenhouse-06": {
+  "scenario": "fw-greenhouse",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "ish-jars-01": {
+  "scenario": "ish-jars",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "ish-jars-02": {
+  "scenario": "ish-jars",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "ish-jars-03": {
+  "scenario": "ish-jars",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "ish-jars-04": {
+  "scenario": "ish-jars",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "ish-jars-05": {
+  "scenario": "ish-jars",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "ish-jars-06": {
+  "scenario": "ish-jars",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "ish-noshow-01": {
+  "scenario": "ish-noshow",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "ish-noshow-02": {
+  "scenario": "ish-noshow",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "ish-noshow-03": {
+  "scenario": "ish-noshow",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "ish-noshow-04": {
+  "scenario": "ish-noshow",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "ish-noshow-05": {
+  "scenario": "ish-noshow",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "ish-noshow-06": {
+  "scenario": "ish-noshow",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "hc-booking-01": {
+  "scenario": "hc-booking",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "hc-booking-02": {
+  "scenario": "hc-booking",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "hc-booking-03": {
+  "scenario": "hc-booking",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "hc-booking-04": {
+  "scenario": "hc-booking",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "hc-booking-05": {
+  "scenario": "hc-booking",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "hc-booking-06": {
+  "scenario": "hc-booking",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "hc-bakery-01": {
+  "scenario": "hc-bakery",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "hc-bakery-02": {
+  "scenario": "hc-bakery",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "hc-bakery-03": {
+  "scenario": "hc-bakery",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "hc-bakery-04": {
+  "scenario": "hc-bakery",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "hc-bakery-05": {
+  "scenario": "hc-bakery",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "hc-bakery-06": {
+  "scenario": "hc-bakery",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "gap-workshop-01": {
+  "scenario": "gap-workshop",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "gap-workshop-02": {
+  "scenario": "gap-workshop",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "gap-workshop-03": {
+  "scenario": "gap-workshop",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "gap-workshop-04": {
+  "scenario": "gap-workshop",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "gap-workshop-05": {
+  "scenario": "gap-workshop",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "gap-workshop-06": {
+  "scenario": "gap-workshop",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "gap-editors-01": {
+  "scenario": "gap-editors",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "gap-editors-02": {
+  "scenario": "gap-editors",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "gap-editors-03": {
+  "scenario": "gap-editors",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "gap-editors-04": {
+  "scenario": "gap-editors",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "gap-editors-05": {
+  "scenario": "gap-editors",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "gap-editors-06": {
+  "scenario": "gap-editors",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "gap-supplier-01": {
+  "scenario": "gap-supplier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "gap-supplier-02": {
+  "scenario": "gap-supplier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "gap-supplier-03": {
+  "scenario": "gap-supplier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "gap-supplier-04": {
+  "scenario": "gap-supplier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "gap-supplier-05": {
+  "scenario": "gap-supplier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "gap-supplier-06": {
+  "scenario": "gap-supplier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "gap-grant-01": {
+  "scenario": "gap-grant",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "gap-grant-02": {
+  "scenario": "gap-grant",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "gap-grant-03": {
+  "scenario": "gap-grant",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "gap-grant-04": {
+  "scenario": "gap-grant",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "gap-grant-05": {
+  "scenario": "gap-grant",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "gap-grant-06": {
+  "scenario": "gap-grant",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-hire-01": {
+  "scenario": "fp-hire",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-hire-02": {
+  "scenario": "fp-hire",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-hire-03": {
+  "scenario": "fp-hire",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-hire-04": {
+  "scenario": "fp-hire",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-hire-05": {
+  "scenario": "fp-hire",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-hire-06": {
+  "scenario": "fp-hire",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-gym-01": {
+  "scenario": "fp-gym",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-gym-02": {
+  "scenario": "fp-gym",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-gym-03": {
+  "scenario": "fp-gym",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-gym-04": {
+  "scenario": "fp-gym",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-gym-05": {
+  "scenario": "fp-gym",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-gym-06": {
+  "scenario": "fp-gym",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-lunch-01": {
+  "scenario": "fp-lunch",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-lunch-02": {
+  "scenario": "fp-lunch",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-lunch-03": {
+  "scenario": "fp-lunch",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-lunch-04": {
+  "scenario": "fp-lunch",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-lunch-05": {
+  "scenario": "fp-lunch",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-lunch-06": {
+  "scenario": "fp-lunch",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-tutor-01": {
+  "scenario": "fp-tutor",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-tutor-02": {
+  "scenario": "fp-tutor",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-tutor-03": {
+  "scenario": "fp-tutor",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-tutor-04": {
+  "scenario": "fp-tutor",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-tutor-05": {
+  "scenario": "fp-tutor",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-tutor-06": {
+  "scenario": "fp-tutor",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-results-01": {
+  "scenario": "fp-results",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-results-02": {
+  "scenario": "fp-results",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-results-03": {
+  "scenario": "fp-results",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-results-04": {
+  "scenario": "fp-results",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-results-05": {
+  "scenario": "fp-results",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-results-06": {
+  "scenario": "fp-results",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-studio-01": {
+  "scenario": "fp-studio",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-studio-02": {
+  "scenario": "fp-studio",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-studio-03": {
+  "scenario": "fp-studio",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "fp-studio-04": {
+  "scenario": "fp-studio",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "fp-studio-05": {
+  "scenario": "fp-studio",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "fp-studio-06": {
+  "scenario": "fp-studio",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-close-01": {
+  "scenario": "route-close",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-close-02": {
+  "scenario": "route-close",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-close-03": {
+  "scenario": "route-close",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-close-04": {
+  "scenario": "route-close",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-close-05": {
+  "scenario": "route-close",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-close-06": {
+  "scenario": "route-close",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-chargers-01": {
+  "scenario": "route-chargers",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-chargers-02": {
+  "scenario": "route-chargers",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-chargers-03": {
+  "scenario": "route-chargers",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-chargers-04": {
+  "scenario": "route-chargers",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-chargers-05": {
+  "scenario": "route-chargers",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-chargers-06": {
+  "scenario": "route-chargers",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-feedback-01": {
+  "scenario": "route-feedback",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-feedback-02": {
+  "scenario": "route-feedback",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-feedback-03": {
+  "scenario": "route-feedback",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-feedback-04": {
+  "scenario": "route-feedback",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-feedback-05": {
+  "scenario": "route-feedback",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-feedback-06": {
+  "scenario": "route-feedback",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-attack-01": {
+  "scenario": "route-attack",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-attack-02": {
+  "scenario": "route-attack",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-attack-03": {
+  "scenario": "route-attack",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-attack-04": {
+  "scenario": "route-attack",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-attack-05": {
+  "scenario": "route-attack",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-attack-06": {
+  "scenario": "route-attack",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-office-01": {
+  "scenario": "route-office",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-office-02": {
+  "scenario": "route-office",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-office-03": {
+  "scenario": "route-office",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-office-04": {
+  "scenario": "route-office",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-office-05": {
+  "scenario": "route-office",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-office-06": {
+  "scenario": "route-office",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-doors-01": {
+  "scenario": "route-doors",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-doors-02": {
+  "scenario": "route-doors",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-doors-03": {
+  "scenario": "route-doors",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-doors-04": {
+  "scenario": "route-doors",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-doors-05": {
+  "scenario": "route-doors",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-doors-06": {
+  "scenario": "route-doors",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-fundraiser-01": {
+  "scenario": "route-fundraiser",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-fundraiser-02": {
+  "scenario": "route-fundraiser",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-fundraiser-03": {
+  "scenario": "route-fundraiser",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-fundraiser-04": {
+  "scenario": "route-fundraiser",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-fundraiser-05": {
+  "scenario": "route-fundraiser",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-fundraiser-06": {
+  "scenario": "route-fundraiser",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-delivery-01": {
+  "scenario": "route-delivery",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-delivery-02": {
+  "scenario": "route-delivery",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-delivery-03": {
+  "scenario": "route-delivery",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "route-delivery-04": {
+  "scenario": "route-delivery",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "route-delivery-05": {
+  "scenario": "route-delivery",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "route-delivery-06": {
+  "scenario": "route-delivery",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ }
+}

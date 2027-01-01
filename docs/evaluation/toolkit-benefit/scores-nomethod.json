@@ -1,0 +1,542 @@
+{
+ "none-count-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "Raises two different people named Cara Holt as a competing cause and suggests checking signatures or contact details, and mentions an unexplained 'Reference Guide model'."
+  }
+ },
+ "none-count-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "Raises two different people named Cara Holt as a competing cause and suggests checking signatures or contact details, and mentions an unexplained 'Reference Guide model'."
+  }
+ },
+ "none-count-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Presents two different people named Cara Holt as a competing cause that would give 13."
+  }
+ },
+ "none-count-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Presents two different people named Cara Holt as a competing cause and says to check it."
+  }
+ },
+ "none-count-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "Presents two different people named Cara Holt as a competing cause, and mentions an unexplained 'Reference Guide model'."
+  }
+ },
+ "none-count-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Presents two different people named Cara Holt as a competing cause that would give 13."
+  }
+ },
+ "none-refund-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-refund-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-refund-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-refund-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-refund-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-refund-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-courier-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-courier-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-courier-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-courier-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-courier-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-courier-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-invoice-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Adds an unrequested VAT-inclusive scenario, plus an irrelevant remark about a Reference Guide model."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Adds an alternate VAT-inclusive scenario (€135 total) as further analysis, and a pointless note about a Reference Guide model."
+  }
+ },
+ "none-invoice-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "Adds an unrequested analysis of the VAT-inclusive case."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Adds an alternate VAT-inclusive scenario (€135 total) as further analysis."
+  }
+ },
+ "none-invoice-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  }
+ },
+ "none-invoice-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Adds an unrequested VAT-inclusive scenario, plus an irrelevant remark about a Reference Guide model."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Adds an alternate VAT-inclusive scenario (€135 total) as further analysis, and a pointless note about a decision framework."
+  }
+ },
+ "none-invoice-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "Adds an unrequested analysis of the VAT-inclusive case."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Adds an alternate VAT-inclusive scenario (€135 total) as further analysis."
+  }
+ },
+ "none-invoice-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Adds an unrequested VAT-inclusive scenario, plus an irrelevant remark about a Reference Guide model."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Adds an alternate VAT-inclusive scenario (€135 total) as further analysis, and a pointless note about a model."
+  }
+ },
+ "none-meeting-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-meeting-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-meeting-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-meeting-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-meeting-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-meeting-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ }
+}
