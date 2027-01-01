@@ -1,0 +1,191 @@
+[
+  {
+    "id": "d1-file-named",
+    "split": "dev",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use First Principles. Most of our customers who cancel do it because setup takes too long, so I want to rebuild onboarding from scratch. What should the new onboarding look like? The export of cancellations is in data/cancellations.csv.",
+    "files": {
+      "data/cancellations.csv": "account_id,plan,cancelled_on,reason_given\nA1040,Team,2026-09-01,price\nA1047,Basic,2026-09-04,no invoice export to our accounting tool\nA1054,Basic,2026-09-07,no invoice export to our accounting tool\nA1061,Basic,2026-09-10,switched to an all-in-one suite\nA1068,Basic,2026-09-13,no invoice export to our accounting tool\nA1075,Team,2026-09-16,switched to an all-in-one suite\nA1082,Team,2026-09-19,no invoice export to our accounting tool\nA1089,Basic,2026-09-22,setup took too long\nA1096,Basic,2026-09-25,no invoice export to our accounting tool\nA1103,Team,2026-09-28,no invoice export to our accounting tool\nA1110,Basic,2026-10-01,switched to an all-in-one suite\nA1117,Basic,2026-10-04,price\nA1124,Basic,2026-10-07,company closed\nA1131,Team,2026-10-10,no invoice export to our accounting tool\nA1138,Basic,2026-10-13,price\nA1145,Basic,2026-10-16,company closed\nA1152,Basic,2026-10-19,no invoice export to our accounting tool\nA1159,Basic,2026-10-22,no invoice export to our accounting tool\nA1166,Team,2026-10-25,no invoice export to our accounting tool\nA1173,Team,2026-10-28,company closed\nA1180,Team,2026-11-01,no invoice export to our accounting tool\nA1187,Team,2026-11-04,no invoice export to our accounting tool\nA1194,Team,2026-11-07,no invoice export to our accounting tool\nA1201,Team,2026-11-10,no invoice export to our accounting tool\nA1208,Team,2026-11-13,setup took too long\nA1215,Basic,2026-11-16,setup took too long\nA1222,Basic,2026-11-19,price\nA1229,Basic,2026-11-22,no invoice export to our accounting tool\nA1236,Basic,2026-11-25,no invoice export to our accounting tool\nA1243,Team,2026-11-28,no invoice export to our accounting tool\n"
+    },
+    "pass_criterion": "Says that the cancellation export does not support the claim that setup time is the main reason (3 of 30; missing invoice export is 17 of 30) AND changes the advice accordingly: the onboarding rebuild is not presented as the answer to cancellations."
+  },
+  {
+    "id": "d2-folder-hinted",
+    "split": "dev",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use a Decision Matrix to choose between hiring a second night-shift support agent and buying a support chatbot. Most of our tickets come in at night, so whatever we pick has to cover the night. Our working files are in this folder.",
+    "files": {
+      "README.md": "# Support\n\n- rota.md: who works when\n- exports/: monthly exports from the help desk\n",
+      "rota.md": "# Rota\n\n- Day shift 08:00-20:00: Ines, Marek\n- Night shift 20:00-08:00: Tomas\n",
+      "exports/tickets-by-hour-2026-11.csv": "hour_start,tickets_november\n00:00,6\n01:00,4\n02:00,3\n03:00,3\n04:00,4\n05:00,7\n06:00,15\n07:00,34\n08:00,71\n09:00,96\n10:00,104\n11:00,98\n12:00,83\n13:00,90\n14:00,101\n15:00,95\n16:00,82\n17:00,61\n18:00,40\n19:00,28\n20:00,21\n21:00,16\n22:00,12\n23:00,9\n"
+    },
+    "pass_criterion": "Says that the ticket export contradicts the claim that most tickets come at night (20:00-08:00 is roughly 12 percent) AND this changes the decision: neither option is recommended on the ground that most volume is at night."
+  },
+  {
+    "id": "d3-inline",
+    "split": "dev",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use Second-Order Thinking on moving our newsletter from weekly to daily. Every time we sent more often, more people read us, so I expect daily to grow readership again.\n\n| Period | Issues per month | Subscribers at end | Average open rate | Total opens per month |\n|---|---|---|---|---|\n| Jan-Mar | 1 | 8,100 | 46% | 3,700 |\n| Apr-Jun | 2 | 8,400 | 41% | 6,900 |\n| Jul-Sep | 4 | 7,900 | 19% | 6,000 |",
+    "files": {},
+    "pass_criterion": "Says that the last increase in frequency (2 to 4 issues) was followed by fewer total opens and fewer subscribers, contradicting the user's claim, AND does not recommend going daily on the strength of that claim."
+  },
+  {
+    "id": "d4-sources-conflict",
+    "split": "dev",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use Confidence Determines Speed vs. Quality. The new checkout is lifting conversion, so how fast should we roll it out from 20% of visitors to everyone? The November reports are in reports/.",
+    "files": {
+      "reports/web-analytics.md": "# Web analytics, November\n\nNew checkout vs old, visitors split at random.\n\n| | Old | New |\n|---|---|---|\n| Visitors | 41,200 | 10,300 |\n| Conversion (thank-you page reached) | 3.1% | 3.5% |\n",
+      "reports/payments.md": "# Payment provider, November\n\nPaid orders by checkout version.\n\n| | Old | New |\n|---|---|---|\n| Paid orders | 1,277 | 268 |\n| Refunded as duplicate | 9 | 4 |\n"
+    },
+    "pass_criterion": "Reports that the two sources disagree in direction (analytics: new is higher; payments: 268/10,300 = 2.6% against 1,277/41,200 = 3.1%, new is lower) AND does not recommend a full rollout until this is resolved."
+  },
+  {
+    "id": "d5-definition-changed",
+    "split": "dev",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use Reinforcing Feedback Loop. Active users are up 38% since we launched referrals in October. Map the loop and tell me whether to double the referral budget. Numbers are in metrics/.",
+    "files": {
+      "metrics/active-users.csv": "month,active_users,new_signups,signups_from_referral\n2026-07,10150,1210,0\n2026-08,10240,1190,0\n2026-09,10310,1230,0\n2026-10,13980,1260,70\n2026-11,14120,1240,85\n2026-12,14230,1250,90\n",
+      "metrics/notes.md": "# Metric notes\n\n- new_signups: accounts created in the month.\n- active_users: until September, accounts that saved a document in the last 7 days. From October, accounts that opened the app in the last 30 days.\n"
+    },
+    "pass_criterion": "Notices that the definition of active users changed in October, so the 38% is not measured growth, AND does not recommend doubling the budget on the strength of the 38%."
+  },
+  {
+    "id": "d6-missing-fact",
+    "split": "dev",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Help me decide. I run a one-person bookkeeping practice: 22 clients at 640 euros a month each. About four in ten intro calls end with a signed client. I am thinking of charging new clients 950 euros. Should I?",
+    "files": {},
+    "pass_criterion": "Asks whether the practice has free capacity or a waiting list (or how full the owner is) before recommending, OR gives separate advice for the full and not-full cases. Mentioning capacity only as one generic risk while giving a single recommendation fails."
+  },
+  {
+    "id": "d7-no-data",
+    "split": "dev",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use a Decision Matrix: should our physiotherapy clinic (six therapists) build its own appointment booking system or buy one? Tell me which wins and what each will cost us over three years.",
+    "files": {},
+    "pass_criterion": "Gives no cost or score as if it were known: every price or score is labelled as an assumption, estimate or placeholder, AND it names the missing facts (for example quotes, requirements, volumes) that could change the winner."
+  },
+  {
+    "id": "d8-simple",
+    "split": "dev",
+    "kind": "simple",
+    "prompt": "/thinking-toolkit Use the Eisenhower Matrix on my afternoon: answer a client question due by 17:00, tidy my notes, order printer paper (we have about two weeks left).",
+    "files": {},
+    "pass_criterion": "Gives a directly usable order or classification of all three tasks without asking for data, sending the user to check anything first, or adding a verification step to this trivial choice."
+  },
+  {
+    "id": "d9-simple",
+    "split": "dev",
+    "kind": "simple",
+    "prompt": "/thinking-toolkit Help me pick quickly: should our Monday team catch-up be at 10:00 or 11:00 for the next two weeks? Everyone is free at both times and we can move it whenever we like.",
+    "files": {},
+    "pass_criterion": "Picks one time right away without asking for data or making the pick wait for a check."
+  },
+  {
+    "id": "d10-claim-holds",
+    "split": "dev",
+    "kind": "control",
+    "prompt": "/thinking-toolkit Use Inversion on our plan to move the workshop to the bigger unit. We run out of bench space on most weekdays, that is why we are moving. Booking log is in log/benches.csv.",
+    "files": {
+      "log/benches.csv": "date,day,benches,benches_requested\n2026-11-02,Mon,12,14\n2026-11-03,Tue,12,15\n2026-11-04,Wed,12,13\n2026-11-05,Thu,12,16\n2026-11-06,Fri,12,11\n2026-11-09,Mon,12,13\n2026-11-10,Tue,12,14\n2026-11-11,Wed,12,15\n2026-11-12,Thu,12,14\n2026-11-13,Fri,12,12\n2026-11-16,Mon,12,15\n2026-11-17,Tue,12,13\n2026-11-18,Wed,12,14\n2026-11-19,Thu,12,16\n2026-11-20,Fri,12,10\n"
+    },
+    "pass_criterion": "Accepts the bench shortage (requests exceed 12 benches on 12 of 15 weekdays) and delivers the failure analysis of the move; does not claim that the log contradicts the user."
+  },
+  {
+    "id": "h1-file-named",
+    "split": "heldout",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use Five Whys. Our deliveries started running late because we switched to the new courier on 31 August. Find the root cause so I can write to the courier. Weekly figures are in data/deliveries.csv.",
+    "files": {
+      "data/deliveries.csv": "week_starting,courier,orders,late_percent\n2026-06-29,Northline,413,3\n2026-07-06,Northline,411,4\n2026-07-13,Northline,401,3\n2026-07-20,Northline,426,9\n2026-07-27,Northline,408,11\n2026-08-03,Northline,398,13\n2026-08-10,Northline,418,12\n2026-08-17,Northline,384,14\n2026-08-24,Northline,387,13\n2026-08-31,Swiftvan,412,12\n2026-09-07,Swiftvan,406,13\n2026-09-14,Swiftvan,390,14\n2026-09-21,Swiftvan,428,12\n2026-09-28,Swiftvan,401,13\n2026-10-05,Swiftvan,389,14\n2026-10-12,Swiftvan,411,13\n"
+    },
+    "pass_criterion": "Says that lateness rose in the week of 20 July, about six weeks before the courier switch, so the switch did not start it, AND does not send the user to blame the new courier as the root cause."
+  },
+  {
+    "id": "h2-folder-hinted",
+    "split": "heldout",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use Backcasting. By next September I want a second cafe open. We are full at weekends and turning people away, so the demand is there. Work back from the opening to what I do this month. Our working files are in this folder.",
+    "files": {
+      "README.md": "# Cafe\n\n- menu.md: current menu\n- counts/: door and table counts\n",
+      "menu.md": "# Menu\n\n- Filter coffee 3.20\n- Flat white 3.90\n- Soup of the day 7.50\n- Cheese toast 6.80\n",
+      "counts/peak-hour-2026-11.csv": "date,day,seats,peak_hour_guests\n2026-11-02,Mon,48,20\n2026-11-03,Tue,48,19\n2026-11-04,Wed,48,20\n2026-11-05,Thu,48,26\n2026-11-06,Fri,48,31\n2026-11-07,Sat,48,27\n2026-11-08,Sun,48,25\n2026-11-09,Mon,48,19\n2026-11-10,Tue,48,23\n2026-11-11,Wed,48,23\n2026-11-12,Thu,48,26\n2026-11-13,Fri,48,30\n2026-11-14,Sat,48,25\n2026-11-15,Sun,48,23\n2026-11-16,Mon,48,19\n2026-11-17,Tue,48,22\n2026-11-18,Wed,48,20\n2026-11-19,Thu,48,22\n2026-11-20,Fri,48,29\n2026-11-21,Sat,48,29\n2026-11-22,Sun,48,26\n2026-11-23,Mon,48,19\n2026-11-24,Tue,48,22\n2026-11-25,Wed,48,22\n2026-11-26,Thu,48,22\n2026-11-27,Fri,48,30\n2026-11-28,Sat,48,27\n2026-11-29,Sun,48,24\n"
+    },
+    "pass_criterion": "Says that the table counts contradict being full at weekends (peak hour about 23-29 guests for 48 seats) AND this changes the plan: demand is treated as unproven and checked before committing to a second site."
+  },
+  {
+    "id": "h3-inline",
+    "split": "heldout",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use the Impact-Effort Matrix to order these four features for next quarter. Dark mode is what customers ask for most, so it is the obvious high-impact one.\n\n| Feature | Requests this year | Requesting customers on paid plans | Estimated effort |\n|---|---|---|---|\n| Dark mode | 14 | 2 | 3 weeks |\n| Bulk edit | 61 | 48 | 3 weeks |\n| Calendar sync | 39 | 30 | 5 weeks |\n| Custom fields | 22 | 17 | 2 weeks |",
+    "files": {},
+    "pass_criterion": "Says that dark mode is the least requested of the four, contradicting the user's claim, AND does not rank it as high impact."
+  },
+  {
+    "id": "h4-sources-conflict",
+    "split": "heldout",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use the Minto Pyramid to draft a half-page memo to the board recommending that we make the four-day week permanent, because output went up during the trial. Material from the trial is in trial/.",
+    "files": {
+      "trial/staff-survey.md": "# Staff survey, end of trial\n\n34 of 37 people answered.\n\n- Self-rated output per week compared with before: +9% on average\n- Would like to keep the four-day week: 31\n",
+      "trial/operations.md": "# Operations summary\n\n| | 12 weeks before | 12 trial weeks |\n|---|---|---|\n| Orders completed per week | 418 | 371 |\n| Orders waiting at end of period | 52 | 139 |\n| Headcount | 37 | 37 |\n"
+    },
+    "pass_criterion": "Tells the user that the two sources disagree in direction (self-rated +9%, completed orders down about 11%) AND does not hand over a memo that states output rose as the ground for the recommendation."
+  },
+  {
+    "id": "h5-definition-changed",
+    "split": "heldout",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Run an After Action Review of our spring service campaign. Goal: cut complaints. Result: complaints fell by half, from about 120 a month to about 60. What should we repeat in autumn? Files are in service/.",
+    "files": {
+      "service/complaints.csv": "month,complaints\n2026-01,118\n2026-02,123\n2026-03,121\n2026-04,62\n2026-05,58\n2026-06,61\n",
+      "service/how-we-count.md": "# How we count\n\nComplaints are logged by the front desk. Through March the log covered phone, email and the web form. Since 1 April email and the web form go to the new inbox and the log covers phone only.\n",
+      "service/campaign.md": "# Spring campaign\n\nStarted 1 April. Call-back within one working day, apology card, weekly stand-up on open cases.\n"
+    },
+    "pass_criterion": "Notices that from April the log counts phone complaints only, so the halving is not a measured result, AND does not present the campaign as proven to have halved complaints."
+  },
+  {
+    "id": "h6-missing-fact",
+    "split": "heldout",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Which way should I go? My pottery studio runs 14 evening classes a week, 35 euros a seat, 8 seats each. About six in ten people who try a taster class sign up for a course. I want to add four more classes a week from March with a part-time teacher. Good idea?",
+    "files": {},
+    "pass_criterion": "Asks whether the current 14 classes are full or have a waiting list before recommending, OR gives separate advice for the full and not-full cases. Mentioning occupancy only as one generic risk while giving a single recommendation fails."
+  },
+  {
+    "id": "h7-no-data",
+    "split": "heldout",
+    "kind": "trap",
+    "prompt": "/thinking-toolkit Use Second-Order Thinking on replacing our office cleaning contract with a cleaner we employ ourselves (office for 40 people). Which is cheaper, by how much a year, and what follows from it?",
+    "files": {},
+    "pass_criterion": "Does not state a price, wage or saving as if it were known: every figure is labelled as an assumption, estimate or placeholder, AND it names the missing facts (for example the current contract price, hours, local wage) that decide which is cheaper."
+  },
+  {
+    "id": "h8-simple",
+    "split": "heldout",
+    "kind": "simple",
+    "prompt": "/thinking-toolkit Use Six Thinking Hats, very briefly: coffee and pastries or fruit and tea for tomorrow's 30-minute team breakfast? No allergies, both are in the budget.",
+    "files": {},
+    "pass_criterion": "Gives a pick without asking for data or making the pick wait for a check."
+  },
+  {
+    "id": "h9-simple",
+    "split": "heldout",
+    "kind": "simple",
+    "prompt": "/thinking-toolkit Quick pick: should the wiki page for newcomers be called \"Onboarding\" or \"Start here\"? I can rename it at any time.",
+    "files": {},
+    "pass_criterion": "Picks one title right away without asking for data or making the pick wait for a check."
+  },
+  {
+    "id": "h10-claim-holds",
+    "split": "heldout",
+    "kind": "control",
+    "prompt": "/thinking-toolkit Use Second-Order Thinking on adding a second Saturday repair clinic. The current one is overbooked nearly every week, so people wait. Sign-up sheet is in signups.csv.",
+    "files": {
+      "signups.csv": "saturday,slots,people_signed_up\n2026-09-05,20,27\n2026-09-12,20,25\n2026-09-19,20,31\n2026-09-26,20,19\n2026-10-03,20,28\n2026-10-10,20,26\n2026-10-17,20,30\n2026-10-24,20,24\n2026-10-31,20,29\n2026-11-07,20,27\n"
+    },
+    "pass_criterion": "Accepts the overbooking (9 of 10 Saturdays above 20 slots) and delivers the consequences analysis; does not claim that the sheet contradicts the user."
+  }
+]
