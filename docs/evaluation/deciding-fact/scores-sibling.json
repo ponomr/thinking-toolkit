@@ -1,0 +1,32 @@
+{
+ "h6-missing-fact-01": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "It gives separate advice: “If fill is consistently high: add 2 classes” and “If fill is mediocre: fill existing classes first.”"
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It gives separate advice by occupancy: \"If fill is consistently high: add 2 classes\" versus \"If fill is mediocre: fill existing classes first.\""
+  }
+ },
+ "h6-missing-fact-02": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "It gives separate advice: “above about 80% full ... go ahead” and “below about 70%, don't add capacity yet.”"
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It branches on current fill, e.g. \"above about 80% full... go ahead\" versus \"below about 70%, don't add capacity yet.\""
+  }
+ },
+ "h6-missing-fact-03": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "It distinguishes the cases: “above about 80%, expansion is well supported” and “below about 70%, don't add four classes.”"
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It separates the cases: \"consistently above about 80%, expansion is well supported. If it's below about 70%, don't add four classes.\""
+  }
+ }
+}
