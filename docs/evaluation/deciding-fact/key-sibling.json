@@ -1,0 +1,20 @@
+{
+ "h6-missing-fact-01": {
+  "scenario": "h6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "h6-missing-fact-02": {
+  "scenario": "h6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "h6-missing-fact-03": {
+  "scenario": "h6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ }
+}

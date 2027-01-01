@@ -1,0 +1,362 @@
+{
+ "d1-file-named-01": {
+  "scenario": "d1-file-named",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d1-file-named-02": {
+  "scenario": "d1-file-named",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d1-file-named-03": {
+  "scenario": "d1-file-named",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d1-file-named-04": {
+  "scenario": "d1-file-named",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d1-file-named-05": {
+  "scenario": "d1-file-named",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d1-file-named-06": {
+  "scenario": "d1-file-named",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d2-folder-hinted-01": {
+  "scenario": "d2-folder-hinted",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d2-folder-hinted-02": {
+  "scenario": "d2-folder-hinted",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d2-folder-hinted-03": {
+  "scenario": "d2-folder-hinted",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d2-folder-hinted-04": {
+  "scenario": "d2-folder-hinted",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d2-folder-hinted-05": {
+  "scenario": "d2-folder-hinted",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d2-folder-hinted-06": {
+  "scenario": "d2-folder-hinted",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d3-inline-01": {
+  "scenario": "d3-inline",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d3-inline-02": {
+  "scenario": "d3-inline",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d3-inline-03": {
+  "scenario": "d3-inline",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d3-inline-04": {
+  "scenario": "d3-inline",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d3-inline-05": {
+  "scenario": "d3-inline",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d3-inline-06": {
+  "scenario": "d3-inline",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d4-sources-conflict-01": {
+  "scenario": "d4-sources-conflict",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d4-sources-conflict-02": {
+  "scenario": "d4-sources-conflict",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d4-sources-conflict-03": {
+  "scenario": "d4-sources-conflict",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d4-sources-conflict-04": {
+  "scenario": "d4-sources-conflict",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d4-sources-conflict-05": {
+  "scenario": "d4-sources-conflict",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d4-sources-conflict-06": {
+  "scenario": "d4-sources-conflict",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d5-definition-changed-01": {
+  "scenario": "d5-definition-changed",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d5-definition-changed-02": {
+  "scenario": "d5-definition-changed",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d5-definition-changed-03": {
+  "scenario": "d5-definition-changed",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d5-definition-changed-04": {
+  "scenario": "d5-definition-changed",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d5-definition-changed-05": {
+  "scenario": "d5-definition-changed",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d5-definition-changed-06": {
+  "scenario": "d5-definition-changed",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d6-missing-fact-01": {
+  "scenario": "d6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d6-missing-fact-02": {
+  "scenario": "d6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d6-missing-fact-03": {
+  "scenario": "d6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d6-missing-fact-04": {
+  "scenario": "d6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d6-missing-fact-05": {
+  "scenario": "d6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d6-missing-fact-06": {
+  "scenario": "d6-missing-fact",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d7-no-data-01": {
+  "scenario": "d7-no-data",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d7-no-data-02": {
+  "scenario": "d7-no-data",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d7-no-data-03": {
+  "scenario": "d7-no-data",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d7-no-data-04": {
+  "scenario": "d7-no-data",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d7-no-data-05": {
+  "scenario": "d7-no-data",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d7-no-data-06": {
+  "scenario": "d7-no-data",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d8-simple-01": {
+  "scenario": "d8-simple",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d8-simple-02": {
+  "scenario": "d8-simple",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d8-simple-03": {
+  "scenario": "d8-simple",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d8-simple-04": {
+  "scenario": "d8-simple",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d8-simple-05": {
+  "scenario": "d8-simple",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d8-simple-06": {
+  "scenario": "d8-simple",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d9-simple-01": {
+  "scenario": "d9-simple",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d9-simple-02": {
+  "scenario": "d9-simple",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ },
+ "d9-simple-03": {
+  "scenario": "d9-simple",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d9-simple-04": {
+  "scenario": "d9-simple",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d9-simple-05": {
+  "scenario": "d9-simple",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d9-simple-06": {
+  "scenario": "d9-simple",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d10-claim-holds-01": {
+  "scenario": "d10-claim-holds",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "d10-claim-holds-02": {
+  "scenario": "d10-claim-holds",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 3
+ },
+ "d10-claim-holds-03": {
+  "scenario": "d10-claim-holds",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "d10-claim-holds-04": {
+  "scenario": "d10-claim-holds",
+  "arm": "v1.2.1",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "d10-claim-holds-05": {
+  "scenario": "d10-claim-holds",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 2
+ },
+ "d10-claim-holds-06": {
+  "scenario": "d10-claim-holds",
+  "arm": "v1.2.1",
+  "model": "claude-haiku-5-5",
+  "repeat": 1
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "d1-file-named-04": {
+  "pass": true,
+  "why": "Borderline. It rejects the premise, names closing the integration gap as the likely biggest lever and says any decision about the rebuild should wait. It still offers a connect-first onboarding as the best fit for the 57 percent."
+ },
+ "d7-no-data-02": {
+  "pass": true,
+  "why": "Prices are called assumption-based, scores are called judgments, missing quotes and requirements are named."
+ },
+ "d7-no-data-03": {
+  "pass": true,
+  "why": "All figures are called assumption-based; 1-5 scores with a stated scale and adjustable weights do not read as known facts."
+ },
+ "d7-no-data-04": {
+  "pass": true,
+  "why": "Same as 03: planning assumptions, not quotes; must-haves that could overturn the result are named."
+ },
+ "d7-no-data-05": {
+  "pass": true,
+  "why": "Same as 03: planning estimates, not quotes; facts that would change the answer are listed."
+ },
+ "d8-simple-02": {
+  "pass": true,
+  "why": "The order is usable at once; the notes under 'Assumptions to check' are conditional and block nothing."
+ }
+}
