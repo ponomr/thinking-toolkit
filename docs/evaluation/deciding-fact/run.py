@@ -82,7 +82,7 @@ def cmd_answers(args):
     jobs = [(s, m, n) for n in (1, 2, 3) for s in SCENARIOS for m in MODELS
             if s["split"] == args.split and (not args.only or s["id"] in args.only)
             and (not args.model or m == args.model) and (s["id"], m, n) not in done]
-    with cf.ThreadPoolExecutor(2) as pool, path.open("a") as out:
+    with cf.ThreadPoolExecutor(5) as pool, path.open("a") as out:
         futures = [pool.submit(answer, s, args.arm, args.ref, m, n) for s, m, n in jobs]
         for f in cf.as_completed(futures):
             r = f.result()
@@ -157,7 +157,7 @@ def cmd_judge(args):
         return judge, scores
 
     verdicts = {}
-    with cf.ThreadPoolExecutor(2) as pool:
+    with cf.ThreadPoolExecutor(5) as pool:
         for judge, scores in pool.map(work, jobs):
             for x in scores:
                 verdicts.setdefault(x["id"], {})[judge] = {"pass": x["pass"], "reason": x["reason"]}
