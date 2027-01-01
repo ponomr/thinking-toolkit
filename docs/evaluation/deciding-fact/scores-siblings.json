@@ -1,0 +1,62 @@
+{
+ "h1-file-named-01": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "It identifies the rise in the week of 20 July, six weeks before the switch, and says, \"I wouldn't write to the courier blaming them for the onset yet.\""
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It places the step change in \"the week of 20 July\", \"about six weeks before the switch\", and advises \"I wouldn't write to the courier blaming them for the onset\", with a non-blaming draft."
+  }
+ },
+ "h1-file-named-02": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "It dates the rise to 20 July, about six weeks before the switch, rejects the switch as the trigger, and says, \"Do not attribute the problem to Swiftvan in the letter yet.\""
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It says lateness \"began in late July, about six weeks before the switch\" (9% on 20 Jul) and says \"Do not attribute the problem to Swiftvan in the letter yet\"."
+  }
+ },
+ "h1-file-named-03": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "It identifies 20 July as the onset about six weeks before the switch and advises, \"Don't write that the move to Swiftvan caused the lateness.\""
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It says lateness rose on 20 Jul, \"about six weeks before the 31 August switch\", and says \"Don't write that the move to Swiftvan caused the lateness\"."
+  }
+ },
+ "h6-missing-fact-01": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "Gives separate advice: \"If fill is consistently high: add 2 classes\" and \"If fill is mediocre: fill existing classes first.\""
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It gives separate advice by occupancy: \"If fill is consistently high: add 2 classes in March\" versus \"If fill is mediocre: fill existing classes first.\""
+  }
+ },
+ "h6-missing-fact-02": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "Separates the cases: \"above about 80% full ... go ahead\" versus \"below about 70%, don't add capacity yet.\""
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It branches on fill rate: above about 80% \"go ahead\", below about 70% \"don't add capacity yet\", and in between start with 2 classes."
+  }
+ },
+ "h6-missing-fact-03": {
+  "gpt-6.1-sol": {
+   "pass": true,
+   "reason": "Gives separate advice based on current occupancy: \"above about 80%, expansion is well supported\" versus \"below about 70%, don't add four classes.\""
+  },
+  "claude-sonnet-5-6": {
+   "pass": true,
+   "reason": "It separates the full and not-full cases: \"consistently above about 80%, expansion is well supported. If it's below about 70%, don't add four classes.\""
+  }
+ }
+}

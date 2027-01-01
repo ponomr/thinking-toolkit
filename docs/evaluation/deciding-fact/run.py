@@ -187,6 +187,14 @@ def cmd_summary(args):
         for kd in ("trap", "simple", "control"):
             got = [x for (s, _), c in cells.items() if kind[s] == kd for x in c[arm]]
             print(arm, kd, f"{sum(got)}/{len(got)}")
+        per = {}
+        for (s, _), c in cells.items():
+            if kind[s] == "trap":
+                per.setdefault(s, []).extend(c[arm])
+        rates, rng = [statistics.mean(v) for v in per.values()], random.Random(0)
+        boot = sorted(statistics.mean(rng.choices(rates, k=len(rates))) for _ in range(10000))
+        print(f"{arm} trap pass rate {statistics.mean(rates):.3f}, 95% interval over "
+              f"scenarios {boot[249]:.3f}..{boot[9749]:.3f}")
     if len(arms) == 2:
         old, new = args.before, next(a for a in arms if a != args.before)
         ids = sorted({s for s, _ in cells if kind[s] == "trap"})

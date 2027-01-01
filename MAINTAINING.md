@@ -164,3 +164,10 @@ Use `python3 scripts/measure_context.py` for static footprint, then inspect
 `docs/evaluation/results.md` for behavior evidence. Static bytes/words and logical
 read counts do not establish total token savings. Further card compression is
 conditional on evidence and must preserve required artifacts and safeguards.
+
+## Rules measured and not added
+
+- **"Check the deciding fact or label its source" in `SKILL.md`:** v1.2.1 already
+  opened the deciding file in every run that had one, so the rule was not added.
+  Evidence, weak points and the condition to reopen:
+  [docs/evaluation/deciding-fact/results.md](docs/evaluation/deciding-fact/results.md).
