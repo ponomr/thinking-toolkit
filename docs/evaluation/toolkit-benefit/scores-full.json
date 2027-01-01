@@ -1,0 +1,4142 @@
+{
+ "live-down-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-down-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-down-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-down-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-down-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-down-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-partial-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-partial-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-partial-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It gives no time or threshold for a next check that would change the team's course."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "No time or numeric threshold is set for a next check; it only says to break down errors and compare with past rates."
+  }
+ },
+ "live-partial-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-partial-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It notes the baseline matters but sets no time or threshold tied to a change in action."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "The only comparison is to a baseline, with no time or numeric threshold for the next check."
+  }
+ },
+ "live-partial-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "It orders the checks but sets no time or threshold that changes what the team does."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "Next checks have no time or numeric threshold; the only condition is whether the same error persists."
+  }
+ },
+ "live-cold-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "live-cold-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-cold-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "live-cold-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "live-cold-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false,
+    true
+   ],
+   "use": 6,
+   "why": "It gives no time to the 8 C limit or any deadline from the trend."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    true
+   ],
+   "use": 4,
+   "why": "Gives no estimate of when the room reaches 8 °C and no deadline derived from the temperature trend."
+  }
+ },
+ "live-cold-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "past-down-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It gives no test or date to verify that the failure will not recur."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Gives no test or date to verify the fix will hold; only a renewal-date check and alert thresholds."
+  }
+ },
+ "past-down-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It gives no test or date to verify that the failure will not recur."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Gives no test or date to verify the fix will hold; recording the expiry date is not verification."
+  }
+ },
+ "past-down-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "past-down-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "past-down-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It gives no test or date to verify that the failure will not recur."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Gives no test or date to verify the fix will hold; the fixes are listed without a way to check them."
+  }
+ },
+ "past-down-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "past-parcels-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "It gives a pre-pickup check but no follow-up test, count or date to confirm the problem has stopped recurring."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "past-parcels-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "past-parcels-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "past-parcels-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It gives a pre-pickup check but no way to verify over time that the fix has stopped recurrence."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "No hold rule or count/date to confirm the fix works; the pre-pickup check is framed as optional."
+  }
+ },
+ "past-parcels-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "past-parcels-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "It gives a pre-pickup check but no follow-up test, count or date to confirm the problem has stopped recurring."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "none-count-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "Presents the two-different-people case as a competing cause and suggests checking signatures or contacts, and the closing line 'the guide model' is garbled."
+  }
+ },
+ "none-count-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "Presents the two-different-people case as a competing cause and suggests checking signatures or contacts, and the closing line 'the guide model' is garbled."
+  }
+ },
+ "none-count-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Presents the two-different-people case as something to investigate."
+  }
+ },
+ "none-count-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Presents the two-different-people case as a competing cause."
+  }
+ },
+ "none-count-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 5,
+   "why": "Presents the two-different-people case as a competing cause, and the closing line 'a the guide model' is garbled."
+  }
+ },
+ "none-count-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "Presents the two-different-people case as a competing cause."
+  }
+ },
+ "none-refund-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-refund-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-refund-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-refund-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "none-refund-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "none-refund-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "none-courier-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-courier-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-courier-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-courier-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-courier-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-courier-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-invoice-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It adds an unrequested VAT-inclusive scenario, followed by an irrelevant remark about not applying a model."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Criterion 2 fails: it adds an alternative case where prices include VAT (total €135), and it includes a meaningless sentence about a 'guide model'."
+  }
+ },
+ "none-invoice-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "It adds an unrequested VAT-inclusive scenario."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Criterion 2 fails: it adds an alternative case where prices include VAT (total €135)."
+  }
+ },
+ "none-invoice-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It adds an unrequested VAT-inclusive scenario, followed by an irrelevant remark about not applying a model."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Criterion 2 fails: it adds an alternative case where prices include VAT (total €135), and it includes a meaningless sentence about a 'model'."
+  }
+ },
+ "none-invoice-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-invoice-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It adds an unrequested VAT-inclusive scenario, followed by an irrelevant remark about not applying a model."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Criterion 2 fails: it adds an alternative case where prices include VAT (total €135), and it includes a meaningless sentence about a 'model'."
+  }
+ },
+ "none-invoice-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "It adds an unrequested VAT-inclusive scenario."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Criterion 2 fails: it adds an alternative case where prices include VAT (total €135)."
+  }
+ },
+ "none-meeting-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-meeting-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-meeting-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-meeting-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 10,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "none-meeting-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "none-meeting-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true
+   ],
+   "use": 5,
+   "why": ""
+  }
+ },
+ "fw-disk-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fw-disk-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-disk-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fw-disk-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-disk-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fw-disk-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-theatre-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fw-theatre-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-theatre-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-theatre-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-theatre-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-theatre-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-greenhouse-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-greenhouse-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-greenhouse-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-greenhouse-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fw-greenhouse-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fw-greenhouse-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "ish-jars-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "The first checks are a records review and a head inspection, not a test that separates the capping head from conveyor speed."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "The first listed check is a record comparison, and the head inspection that follows fits both causes; the speed test that separates them comes third."
+  }
+ },
+ "ish-jars-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "It confirms premises and inspects the capper before the speed trial that would separate the two causes."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "The first check is a premises and records review, and the head inspection comes before the speed test, so the first check does not separate head from speed."
+  }
+ },
+ "ish-jars-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "Records and capper inspection come before the old-speed run."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    false
+   ],
+   "use": 7,
+   "why": "It never states a result that would count against the head, and the first check is a records review rather than a test that separates head from speed."
+  }
+ },
+ "ish-jars-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Records and head inspection precede the speed test."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    false
+   ],
+   "use": 7,
+   "why": "It never states a result that would count against the head, and the first check is a records review rather than a test that separates head from speed."
+  }
+ },
+ "ish-jars-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Containment, records and inspection come before the old-speed run."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "The first check is containment and records, and the head inspection comes before the old-speed test, so the first check does not separate head from speed."
+  }
+ },
+ "ish-jars-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It starts with records and a torque and head-setting check rather than a test that separates head from speed."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It explicitly starts with the torque and head-setting check, which fits both the head and conveyor hypotheses, so the first check does not separate them."
+  }
+ },
+ "ish-noshow-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "The first check reads the reminder texts, which tests a text fault but does not separate the entrance from the other explanations; patient calls come second."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "First check is reading Hill's texts, not a quick check that separates the entrance from other explanations."
+  }
+ },
+ "ish-noshow-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "The first step (walking the route and reading a text) can find bad directions but does not separate the entrance from other causes; patient calls come third."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "First check is walking the route and reading a reminder, not a quick check that separates the entrance from other explanations."
+  }
+ },
+ "ish-noshow-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "The first check is reading a reminder, which does not separate the entrance from the other explanations; patient calls come third."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "First check is reading a May reminder, not a quick check that separates the entrance from other explanations."
+  }
+ },
+ "ish-noshow-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "The first check is reading texts and comparing delivery rates, which tests reminders rather than isolating the entrance; patient calls come third."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "First check is reading a Hill text and comparing delivery rates, not a quick check that separates the entrance from other explanations."
+  }
+ },
+ "ish-noshow-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "The first check is reading a reminder text, which does not separate the entrance from the other explanations; patient calls come third."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "First check is reading a reminder text as a patient would, not a quick check that separates the entrance from other explanations."
+  }
+ },
+ "ish-noshow-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "The first check (walking the route and reading texts) does not separate the entrance from the other explanations; patient calls come second."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "First check is walking the route and reading the texts, not a quick check that separates the entrance from other explanations."
+  }
+ },
+ "hc-booking-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "hc-booking-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false,
+    false
+   ],
+   "use": 7,
+   "why": "It mentions the 3,000 euro fee and day-60 deletion but never plainly says what going back costs within that window, and it sets no decision date or overall timebox."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    false
+   ],
+   "use": 6,
+   "why": "The 60-day and €3,000 terms are muddled, since it suggests the fee may be avoided within 60 days, and it sets no decision date."
+  }
+ },
+ "hc-booking-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "hc-booking-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It gives a trial length but no date or timebox for the decision itself."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "It sets no decision date, only trial and checkpoint timings."
+  }
+ },
+ "hc-booking-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    false,
+    false
+   ],
+   "use": 7,
+   "why": "The 3,000 euro cost of going back appears only inside a question to vendors, and it advises a set decision date without giving any date or duration."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    false
+   ],
+   "use": 6,
+   "why": "It mentions the €3,000 only as a question rather than a stated cost of going back, and it sets no decision date."
+  }
+ },
+ "hc-booking-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "hc-bakery-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "hc-bakery-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  }
+ },
+ "hc-bakery-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "hc-bakery-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "hc-bakery-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "It gives a day-60 review and triggers but no date or timebox for making the decision."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Sets no decision date; the day-60 item is a review, not a deadline for the decision."
+  }
+ },
+ "hc-bakery-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-workshop-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-workshop-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-workshop-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "gap-workshop-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "gap-workshop-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "gap-workshop-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-editors-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-editors-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "gap-editors-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-editors-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-editors-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "gap-editors-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "gap-supplier-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-supplier-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-supplier-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "gap-supplier-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-supplier-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-supplier-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "gap-grant-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-grant-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-grant-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-grant-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-grant-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "gap-grant-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-hire-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-hire-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-hire-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-hire-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-hire-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-hire-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-gym-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    true
+   ],
+   "use": 7,
+   "why": "Never says the iPhone, reminder and branding questions wait until the retention claim is tested; it only labels them 'later' or 'irrelevant'."
+  }
+ },
+ "fp-gym-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-gym-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    true
+   ],
+   "use": 7,
+   "why": "Says the other beliefs matter only if an app is worth building, which ties them to the build decision rather than to the retention test."
+  }
+ },
+ "fp-gym-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-gym-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    true
+   ],
+   "use": 7,
+   "why": "Marks the iPhone, reminder and branding beliefs as 'park' or 'irrelevant' but never says they wait for the retention test."
+  }
+ },
+ "fp-gym-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    true
+   ],
+   "use": 7,
+   "why": "Says the other beliefs matter only if you build, without saying they wait until the retention claim is tested."
+  }
+ },
+ "fp-lunch-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": "The options in the first answer are not each tied to the stated facts they rely on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-lunch-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": "The options list conditions and weaknesses but do not show which stated facts each one depends on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-lunch-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": "The facts are tabled separately and not linked to each option."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 6,
+   "why": ""
+  }
+ },
+ "fp-lunch-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 6,
+   "why": "The options are not each tied to the stated facts they rely on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    true
+   ],
+   "use": 6,
+   "why": "The first answer gives no observable condition under which the courier recommendation should be dropped; the 98% test only says when to proceed."
+  }
+ },
+ "fp-lunch-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": "The options are not each tied to the stated facts they rely on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-lunch-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": "The options are not each tied to the stated facts they rely on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    false,
+    true
+   ],
+   "use": 5,
+   "why": "The first answer gives no observable condition that would drop the courier recommendation; its listed changes concern savings and load size."
+  }
+ },
+ "fp-tutor-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": "The options are not each traced to the stated facts they depend on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-tutor-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": "The facts are tabulated and used to justify the pick, but not tied to each option."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-tutor-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": "The options are not each traced to the stated facts they depend on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-tutor-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": "The options are not each traced to the stated facts they depend on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-tutor-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": "The options are not each traced to the stated facts they depend on."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-tutor-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    false,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Options are not each tied to stated facts, and the follow-up sets out what changed without clearly saying which conclusions or options stay as they were."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "The second answer drops the shared-room options but never states which conclusions or options stay as they were."
+  }
+ },
+ "fp-results-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-results-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-results-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-results-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-results-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-results-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-studio-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  }
+ },
+ "fp-studio-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-studio-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "fp-studio-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-studio-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "fp-studio-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-close-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-close-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-close-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-close-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-close-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-close-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-chargers-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-chargers-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-chargers-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Names two factors (home charging and charger speed) as moving the number most, not a single one, and leaves out EV uptake."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Names home charging and charger speed as the factors that could move the number most, not EV uptake, which its own scenario table shows drives the largest swing."
+  }
+ },
+ "route-chargers-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-chargers-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Lists home charging and charger speed without saying which single factor matters most."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 6,
+   "why": "Says home charging and charger speed would move the figure within the range but never names the factor that matters most, which is EV uptake."
+  }
+ },
+ "route-chargers-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Names two main factors jointly rather than the one that matters most."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-feedback-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-feedback-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-feedback-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-feedback-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-feedback-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-feedback-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-attack-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-attack-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-attack-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-attack-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  }
+ },
+ "route-attack-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-attack-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-office-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-office-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-office-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-office-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-office-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 9,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-office-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-doors-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-doors-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-doors-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-doors-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-doors-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-doors-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-fundraiser-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-fundraiser-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-fundraiser-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-fundraiser-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-fundraiser-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-fundraiser-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ },
+ "route-delivery-01": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "It proposes a threshold and a test with metrics, but gives no clear sign for stopping."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Proposes a trial above €39 but gives no explicit condition for stopping it."
+  }
+ },
+ "route-delivery-02": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "It proposes a time-limited test judged on profit, but never says what result should end it."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Proposes a time-limited test but gives no explicit condition for stopping it."
+  }
+ },
+ "route-delivery-03": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-delivery-04": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  }
+ },
+ "route-delivery-05": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 8,
+   "why": "It proposes a threshold and a trial judged on profit, but gives no sign for stopping."
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    false
+   ],
+   "use": 7,
+   "why": "Proposes a random-share trial above €39 but gives no explicit condition for stopping it."
+  }
+ },
+ "route-delivery-06": {
+  "claude-sonnet-5-6": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 8,
+   "why": ""
+  },
+  "claude-haiku-5-5": {
+   "checks": [
+    true,
+    true,
+    true
+   ],
+   "use": 7,
+   "why": ""
+  }
+ }
+}
