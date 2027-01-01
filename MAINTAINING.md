@@ -176,3 +176,7 @@ conditional on evidence and must preserve required artifacts and safeguards.
   them): nine did not show up in v1.2.1 answers. One about Ishikawa did, and is
   open. The same run found no large benefit over the model alone:
   [docs/evaluation/toolkit-benefit/results.md](docs/evaluation/toolkit-benefit/results.md).
+- **Linking each First Principles option to its facts and a cancel condition:** the
+  judges disagreed, so all 12 answers were read again. One of six toolkit answers
+  left one rejected option without its fact. Quotes and the condition to reopen:
+  [docs/evaluation/toolkit-benefit/option-facts.md](docs/evaluation/toolkit-benefit/option-facts.md).
