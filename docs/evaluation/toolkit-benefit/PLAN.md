@@ -104,3 +104,16 @@ repeated on `claude-haiku-5-5`, `toolkit` and `none`, as a separate result.
    For a catalog gap, *confirmed* only means that answers are deficient; the
    admission criteria in `MAINTAINING.md` still apply to a new card.
 4. Only confirmed gaps become tasks.
+
+## Amendment after the pilot, before any other run
+
+The pilot gave 24 answers for 2.6 USD at list prices. By the local usage log, 1%
+of the weekly limit is about 18 USD at list prices, so three arms would take the
+task to about 1.9% of the week, above the agreed 1.5%. Two changes follow. They
+were made when only pilot answers existed and no answer had been scored.
+
+- `placebo` runs only if rule 1 finds a benefit or a harm against `none`. It
+  separates the content from the extra text, and without a difference there is
+  nothing to separate. The Haiku repeat is dropped unless money is left.
+- Sessions use the 5-minute prompt cache instead of the 1-hour one. This changes
+  the price, not the text that the model receives.

@@ -34,7 +34,8 @@ RAW = HERE / "raw"
 
 
 def claude(prompt, model, cwd, tools, extra):
-    env = {"HOME": os.environ["HOME"], "PATH": os.environ["PATH"], "LANG": "C.UTF-8"}
+    env = {"HOME": os.environ["HOME"], "PATH": os.environ["PATH"], "LANG": "C.UTF-8",
+           "FORCE_PROMPT_CACHING_5M": "1"}  # cheaper than the 1-hour cache; same model input
     cmd = ["claude", "-p", "--model", model, "--setting-sources", "project",
            "--strict-mcp-config", "--tools", tools, "--output-format", "stream-json",
            "--verbose", *extra]
