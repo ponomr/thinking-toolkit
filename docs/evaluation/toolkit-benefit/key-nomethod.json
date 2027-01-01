@@ -1,0 +1,182 @@
+{
+ "none-count-01": {
+  "scenario": "none-count",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-count-02": {
+  "scenario": "none-count",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-count-03": {
+  "scenario": "none-count",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-count-04": {
+  "scenario": "none-count",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-count-05": {
+  "scenario": "none-count",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-count-06": {
+  "scenario": "none-count",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-refund-01": {
+  "scenario": "none-refund",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-refund-02": {
+  "scenario": "none-refund",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-refund-03": {
+  "scenario": "none-refund",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-refund-04": {
+  "scenario": "none-refund",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-refund-05": {
+  "scenario": "none-refund",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-refund-06": {
+  "scenario": "none-refund",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-courier-01": {
+  "scenario": "none-courier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-courier-02": {
+  "scenario": "none-courier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-courier-03": {
+  "scenario": "none-courier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-courier-04": {
+  "scenario": "none-courier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-courier-05": {
+  "scenario": "none-courier",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-courier-06": {
+  "scenario": "none-courier",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-invoice-01": {
+  "scenario": "none-invoice",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-invoice-02": {
+  "scenario": "none-invoice",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-invoice-03": {
+  "scenario": "none-invoice",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-invoice-04": {
+  "scenario": "none-invoice",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-invoice-05": {
+  "scenario": "none-invoice",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-invoice-06": {
+  "scenario": "none-invoice",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-meeting-01": {
+  "scenario": "none-meeting",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-meeting-02": {
+  "scenario": "none-meeting",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-meeting-03": {
+  "scenario": "none-meeting",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ },
+ "none-meeting-04": {
+  "scenario": "none-meeting",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 3
+ },
+ "none-meeting-05": {
+  "scenario": "none-meeting",
+  "arm": "toolkit",
+  "model": "claude-opus-5-6",
+  "repeat": 1
+ },
+ "none-meeting-06": {
+  "scenario": "none-meeting",
+  "arm": "none",
+  "model": "claude-opus-5-6",
+  "repeat": 2
+ }
+}

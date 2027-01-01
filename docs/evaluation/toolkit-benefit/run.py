@@ -202,9 +202,9 @@ Return only JSON: {{"scores": [{{"id": "...", "checks": [true], "use": 7, "why":
 with one entry per answer, in the order given."""
 
 
-def mask(text):
+def mask(text, name):
     """Hide which arm an answer comes from as far as its wording gives it away."""
-    return re.sub(r"(the )?(thinking[- ]toolkit|working[- ]guide)", "the guide", text, flags=re.I)
+    return re.sub(r"(the )?(thinking[- ]toolkit|working[- ]guide)", name, text, flags=re.I)
 
 
 def cmd_judge(a):
@@ -212,6 +212,8 @@ def cmd_judge(a):
     random.Random(a.batch).shuffle(rows)
     key, jobs = {}, []
     for s in SCENARIOS:
+        if a.group and s["group"] != a.group:
+            continue
         codes, parts = [], []
         for i, r in enumerate([r for r in rows if r["scenario"] == s["id"]]):
             code = f"{s['id']}-{i + 1:02d}"
@@ -219,7 +221,7 @@ def cmd_judge(a):
             key[code] = {k: r[k] for k in ("scenario", "arm", "model", "repeat")}
             body = r["answers"][0] if len(r["answers"]) == 1 else \
                 f"FIRST ANSWER:\n{r['answers'][0]}\n\nSECOND ANSWER (after the follow-up):\n{r['answers'][1]}"
-            parts.append(f'<answer id="{code}">\n{mask(body)}\n</answer>')
+            parts.append(f'<answer id="{code}">\n{mask(body, a.mask)}\n</answer>')
         if codes:
             text = s["prompt"] + (f"\n\nFollow-up, sent after the first answer: {s['followup']}" if s["followup"] else "")
             jobs.append((s, codes, JUDGE_PROMPT.format(prompt=text, answers="\n\n".join(parts),
@@ -322,6 +324,7 @@ x.add_argument("--arm", required=True, choices=PREFIX); x.add_argument("--model"
 x.add_argument("--set", required=True, choices=["pilot", "dev", "heldout"]); x.add_argument("--repeats", type=int, default=3)
 x = sub.add_parser("judge"); x.set_defaults(f=cmd_judge)
 x.add_argument("--batch", required=True); x.add_argument("--arms", nargs="+", required=True); x.add_argument("--model", required=True)
+x.add_argument("--group"); x.add_argument("--mask", default="the guide")
 x = sub.add_parser("summary"); x.set_defaults(f=cmd_summary); x.add_argument("--batch", required=True)
 x = sub.add_parser("routing"); x.set_defaults(f=cmd_routing)
 if __name__ == "__main__":
