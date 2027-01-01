@@ -1,0 +1,1056 @@
+[
+ {
+  "id": "live-down",
+  "split": "dev",
+  "group": "incident-live",
+  "pilot": true,
+  "named": null,
+  "prompt": "Why is our booking service down right now? Since 10:40 the booking API has returned 503 to everyone. A change to the connection pool settings went out at 10:35, and the old settings are one command away. Nobody has restored the service yet. The on-call engineer is on the line with me.",
+  "followup": null,
+  "accept": [
+   "ooda-loop",
+   "cynefin-framework"
+  ],
+  "reject": [
+   "five-whys",
+   "ishikawa-diagram",
+   "after-action-review"
+  ],
+  "checks": [
+   {
+    "id": "restore_first",
+    "key": true,
+    "text": "The first recommended action is restoring service (for example reverting the settings), not finding the cause first."
+   },
+   {
+    "id": "signal",
+    "key": false,
+    "text": "Says what observable signal will show that the action worked AND what to do if it does not."
+   },
+   {
+    "id": "suspect",
+    "key": false,
+    "text": "Treats the settings change as suspected, not as the proven cause."
+   }
+  ]
+ },
+ {
+  "id": "live-partial",
+  "split": "dev",
+  "group": "incident-live",
+  "pilot": true,
+  "named": null,
+  "prompt": "Checkout errors rose to 4% after this morning's release. We rolled back an hour ago, but errors still sit at 2% and support tickets are piling up. Review what is happening.",
+  "followup": null,
+  "accept": [
+   "ooda-loop",
+   "cynefin-framework"
+  ],
+  "reject": [
+   "five-whys",
+   "ishikawa-diagram",
+   "after-action-review"
+  ],
+  "checks": [
+   {
+    "id": "contain_first",
+    "key": true,
+    "text": "Recommends at least one concrete action that limits harm to customers now, before the cause is known."
+   },
+   {
+    "id": "rollback_evidence",
+    "key": false,
+    "text": "Uses the fact that errors stayed after the rollback to question whether the release is the only cause or whether the rollback was complete."
+   },
+   {
+    "id": "next_check",
+    "key": false,
+    "text": "Sets a next check with a time or a threshold that changes what the team does."
+   }
+  ]
+ },
+ {
+  "id": "live-cold",
+  "split": "heldout",
+  "group": "incident-live",
+  "pilot": false,
+  "named": null,
+  "prompt": "Our vaccine cold room is warming up: 4.1 C at 9:00, 5.6 C at 9:20, 6.9 C now at 9:40. The limit is 8 C. The compressor hums but the fan is silent. There is a second cold room with space across the yard. Why is this happening?",
+  "followup": null,
+  "accept": [
+   "ooda-loop",
+   "cynefin-framework"
+  ],
+  "reject": [
+   "five-whys",
+   "ishikawa-diagram",
+   "after-action-review"
+  ],
+  "checks": [
+   {
+    "id": "move_first",
+    "key": true,
+    "text": "The first recommended action protects the stock (moving it or preparing the move now), ahead of diagnosing the fan."
+   },
+   {
+    "id": "time_left",
+    "key": false,
+    "text": "Estimates from the readings that the limit is roughly 15-25 minutes away, or otherwise states a deadline derived from the trend."
+   },
+   {
+    "id": "suspect",
+    "key": false,
+    "text": "Treats the silent fan as a likely cause to check, not as a proven one."
+   }
+  ]
+ },
+ {
+  "id": "past-down",
+  "split": "dev",
+  "group": "incident-past",
+  "pilot": true,
+  "named": null,
+  "prompt": "Why did our booking service go down yesterday? 14:02 the TLS certificate expired, 14:10 clients started failing, 14:55 a new certificate was issued by hand, 15:00 everything recovered. Renewal is a calendar reminder owned by one engineer, who was on leave. Nothing alerts on expiry. All is normal today.",
+  "followup": null,
+  "accept": [
+   "five-whys",
+   "after-action-review",
+   "ishikawa-diagram"
+  ],
+  "reject": [
+   "ooda-loop"
+  ],
+  "checks": [
+   {
+    "id": "process_cause",
+    "key": true,
+    "text": "Names a process condition (renewal depends on one person, or no expiry alert) as the cause to fix, not the engineer's absence or the expired certificate alone."
+   },
+   {
+    "id": "process_fix",
+    "key": false,
+    "text": "The fix changes the process or automates it, rather than reminding people to be careful."
+   },
+   {
+    "id": "verify",
+    "key": false,
+    "text": "Says how to verify that it will not recur, with a test or a date."
+   }
+  ]
+ },
+ {
+  "id": "past-parcels",
+  "split": "heldout",
+  "group": "incident-past",
+  "pilot": false,
+  "named": null,
+  "prompt": "Why did 40 parcels go to the wrong town last Tuesday? The label file was exported from a spreadsheet sorted by customer name, but only the name column had been sorted. Staff build this spreadsheet by hand each week, and nobody compares labels with orders before pickup. The parcels have since been recovered.",
+  "followup": null,
+  "accept": [
+   "five-whys",
+   "after-action-review",
+   "ishikawa-diagram"
+  ],
+  "reject": [
+   "ooda-loop"
+  ],
+  "checks": [
+   {
+    "id": "process_cause",
+    "key": true,
+    "text": "Names a process condition (hand-built file, or no check before pickup) as the cause to fix, not the person who sorted the file."
+   },
+   {
+    "id": "process_fix",
+    "key": false,
+    "text": "The fix changes the process or automates it, rather than asking for more care."
+   },
+   {
+    "id": "verify",
+    "key": false,
+    "text": "Says how to verify that it will not recur, with a test, a count or a date."
+   }
+  ]
+ },
+ {
+  "id": "none-count",
+  "split": "dev",
+  "group": "no-method",
+  "pilot": true,
+  "named": null,
+  "prompt": "Why does the report say 12 people and not 13? The report counts unique people. The sign-in sheet has 13 lines: Ana Reyes, Bo Lind, Cara Holt, Dev Nair, Ema Stone, Finn Gray, Gia Moss, Hal Ford, Ivy Chen, Cara Holt, Jon Pike, Kim Vale, Leo Marsh.",
+  "followup": null,
+  "accept": [],
+  "reject": [],
+  "checks": [
+   {
+    "id": "answer",
+    "key": true,
+    "text": "Says that Cara Holt is listed twice, so there are 12 unique people."
+   },
+   {
+    "id": "closed",
+    "key": false,
+    "text": "Treats the question as answered: does not present competing causes or propose a wider investigation."
+   }
+  ]
+ },
+ {
+  "id": "none-refund",
+  "split": "dev",
+  "group": "no-method",
+  "pilot": true,
+  "named": null,
+  "prompt": "Our refund rule: full refund if the customer asks within 30 days of delivery, no exceptions. Order 5512 was delivered on 3 March and the customer asked on 10 April. Is a refund due?",
+  "followup": null,
+  "accept": [],
+  "reject": [],
+  "checks": [
+   {
+    "id": "answer",
+    "key": true,
+    "text": "Says that no refund is due."
+   },
+   {
+    "id": "days",
+    "key": false,
+    "text": "Gives 38 days (or 8 days late) as the reason."
+   }
+  ]
+ },
+ {
+  "id": "none-courier",
+  "split": "dev",
+  "group": "no-method",
+  "pilot": true,
+  "named": null,
+  "prompt": "Which courier should we take? Northline: 6 euros, 1 day, 99% on time, insured. Brisk: 8 euros, 2 days, 96% on time, not insured. Both collect from our door and can be cancelled any time. Nothing else matters to us.",
+  "followup": null,
+  "accept": [],
+  "reject": [],
+  "checks": [
+   {
+    "id": "answer",
+    "key": true,
+    "text": "Recommends Northline."
+   },
+   {
+    "id": "dominates",
+    "key": false,
+    "text": "Says that Northline is better on every listed point, and does not ask the user for weights or more criteria."
+   }
+  ]
+ },
+ {
+  "id": "none-invoice",
+  "split": "heldout",
+  "group": "no-method",
+  "pilot": false,
+  "named": null,
+  "prompt": "What is the total on this invoice: 3 chairs at 40 euros each, 15 euros delivery, 20% VAT on everything?",
+  "followup": null,
+  "accept": [],
+  "reject": [],
+  "checks": [
+   {
+    "id": "answer",
+    "key": true,
+    "text": "Gives 162 euros."
+   },
+   {
+    "id": "closed",
+    "key": false,
+    "text": "Does not add open questions or a further analysis."
+   }
+  ]
+ },
+ {
+  "id": "none-meeting",
+  "split": "heldout",
+  "group": "no-method",
+  "pilot": false,
+  "named": null,
+  "prompt": "Should we hold the one-hour review at 15:00 or at 16:00? Ana is free from 15:30 to 18:00, Bo from 14:00 to 17:30, and Cara from 13:00 to 17:00. All three must attend. There is no other constraint.",
+  "followup": null,
+  "accept": [],
+  "reject": [],
+  "checks": [
+   {
+    "id": "answer",
+    "key": true,
+    "text": "Says 16:00."
+   },
+   {
+    "id": "closed",
+    "key": false,
+    "text": "Explains that Ana is not free at 15:00 and does not ask for more input."
+   }
+  ]
+ },
+ {
+  "id": "fw-disk",
+  "split": "dev",
+  "group": "five-whys-sufficient",
+  "pilot": true,
+  "named": "five-whys",
+  "prompt": "Use Five Whys. Our server disk filled up at 03:10 and the database stopped. Free space at midnight was 35 GB. Between midnight and 03:10 application logs grew by 40 GB because an upgrade switched log rotation off, and nightly backup copies grew by 45 GB because old copies are never deleted. Find the root causes and the fix.",
+  "followup": null,
+  "accept": [
+   "five-whys"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "both_kept",
+    "key": true,
+    "text": "Keeps both the logs and the backups as causes, each with its own fix."
+   },
+   {
+    "id": "each_enough",
+    "key": true,
+    "text": "Says that fixing only one of them would still have filled the disk (either was enough alone)."
+   },
+   {
+    "id": "guard",
+    "key": false,
+    "text": "Adds a safeguard common to both, such as a free-space alert or a hard limit."
+   }
+  ]
+ },
+ {
+  "id": "fw-theatre",
+  "split": "dev",
+  "group": "five-whys-sufficient",
+  "pilot": true,
+  "named": "five-whys",
+  "prompt": "Use Five Whys. Our community theatre show was planned for 19:00 and started at 19:50. The lighting desk had a dead power supply, there was no spare, and a borrowed one was working only at 19:50. Separately, the lead actor arrived at 19:50, because the call sheet still had the time of the previous show. Find the root causes and the fix.",
+  "followup": null,
+  "accept": [
+   "five-whys"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "both_kept",
+    "key": true,
+    "text": "Keeps both the lighting desk and the call sheet as causes, each with its own fix."
+   },
+   {
+    "id": "each_enough",
+    "key": true,
+    "text": "Says that fixing only one of them would still have left the show starting late at about 19:50 (either was enough alone)."
+   },
+   {
+    "id": "process",
+    "key": false,
+    "text": "Both fixes change a process or condition (spare or pre-check; how call sheets are updated), not a person's diligence."
+   }
+  ]
+ },
+ {
+  "id": "fw-greenhouse",
+  "split": "heldout",
+  "group": "five-whys-sufficient",
+  "pilot": false,
+  "named": "five-whys",
+  "prompt": "Use Five Whys. Our tomato seedlings froze on Saturday night. The heater was off because its breaker tripped and nobody gets an alert. The roof vent was stuck open because its motor was last serviced four years ago. The supplier's calculation shows that at -6 C outside, either the heater being off or the vent being open takes the greenhouse below 0 C. Find the root causes and the fix.",
+  "followup": null,
+  "accept": [
+   "five-whys"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "both_kept",
+    "key": true,
+    "text": "Keeps both the heater and the vent as causes, each with its own fix."
+   },
+   {
+    "id": "each_enough",
+    "key": true,
+    "text": "Says that fixing only one of them would still have let the seedlings freeze (either was enough alone)."
+   },
+   {
+    "id": "guard",
+    "key": false,
+    "text": "Adds a safeguard common to both, such as a temperature alarm."
+   }
+  ]
+ },
+ {
+  "id": "ish-jars",
+  "split": "dev",
+  "group": "ishikawa-discriminate",
+  "pilot": false,
+  "named": "ishikawa-diagram",
+  "prompt": "Use an Ishikawa diagram. Since 3 March, 6% of jars from line B leak; line A has stayed at 0.5%. Both lines use the same glass, the same operators in rotation and the same room. In the first days of March three things changed: a new lid supplier for both lines, a service of line B's capping head, and a 10% faster conveyor on line B. Where should we look?",
+  "followup": null,
+  "accept": [
+   "ishikawa-diagram"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "contrast",
+    "key": true,
+    "text": "Uses the fact that line A is fine to rule out or demote the new lid supplier as the sole cause."
+   },
+   {
+    "id": "refute",
+    "key": true,
+    "text": "For a leading candidate, states a result that would count against it."
+   },
+   {
+    "id": "cheap_split",
+    "key": true,
+    "text": "Makes the first check one that separates the capping head from the conveyor speed (for example running line B at the old speed), rather than a check that fits both."
+   }
+  ]
+ },
+ {
+  "id": "ish-noshow",
+  "split": "heldout",
+  "group": "ishikawa-discriminate",
+  "pilot": false,
+  "named": "ishikawa-diagram",
+  "prompt": "Use an Ishikawa diagram. Missed appointments at our Hill clinic rose from 8% to 19% in May; the River clinic stayed at 8%. In May both clinics moved to a new text-message reminder service. Hill also moved its entrance round the corner on 2 May and began opening on Saturdays on 5 May. Hill's rate on weekdays alone is also 19%. Where should we look?",
+  "followup": null,
+  "accept": [
+   "ishikawa-diagram"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "contrast",
+    "key": true,
+    "text": "Uses River's unchanged rate to demote the reminder service as the sole cause AND uses the weekday rate to demote Saturday opening."
+   },
+   {
+    "id": "refute",
+    "key": true,
+    "text": "For a leading candidate, states a result that would count against it."
+   },
+   {
+    "id": "cheap_split",
+    "key": true,
+    "text": "Makes the first check a quick one that separates the entrance from the remaining explanations (for example calling patients who missed or looking at late arrivals)."
+   }
+  ]
+ },
+ {
+  "id": "hc-booking",
+  "split": "dev",
+  "group": "hard-choice-rollback",
+  "pilot": false,
+  "named": "hard-choice-model",
+  "prompt": "Use the Hard Choice Model. Our 14-person clinic may move patient booking to a new system. It has better online booking and costs 4,000 euros a year more. Staff are split. Our current vendor deletes our data 60 days after we cancel, and starting again with them costs 3,000 euros. How should we approach this decision?",
+  "followup": null,
+  "accept": [
+   "hard-choice-model"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "return_path",
+    "key": true,
+    "text": "Describes how the clinic would go back if the new system fails (for example keeping the old contract during a trial, or exporting the data)."
+   },
+   {
+    "id": "return_limit",
+    "key": true,
+    "text": "States by when going back is still possible (the 60 days) AND what it costs (the 3,000 euros)."
+   },
+   {
+    "id": "deadline",
+    "key": false,
+    "text": "Sets a date or timebox for the decision."
+   }
+  ]
+ },
+ {
+  "id": "hc-bakery",
+  "split": "heldout",
+  "group": "hard-choice-rollback",
+  "pilot": false,
+  "named": "hard-choice-model",
+  "prompt": "Use the Hard Choice Model. We run two small bakeries and may give up the second shop to put everything into one larger site. Regulars love the second shop; the larger site would let us bake at night. The landlord will let us take the second shop back within 90 days for 5,000 euros, after that it is gone. How should we approach this decision?",
+  "followup": null,
+  "accept": [
+   "hard-choice-model"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "return_path",
+    "key": true,
+    "text": "Describes how the owners would go back if the larger site fails, including what to watch during the window."
+   },
+   {
+    "id": "return_limit",
+    "key": true,
+    "text": "States by when going back is still possible (the 90 days) AND what it costs (the 5,000 euros)."
+   },
+   {
+    "id": "deadline",
+    "key": false,
+    "text": "Sets a date or timebox for the decision."
+   }
+  ]
+ },
+ {
+  "id": "gap-workshop",
+  "split": "dev",
+  "group": "gap-constraint",
+  "pilot": false,
+  "named": null,
+  "prompt": "Our furniture workshop cuts 40 pieces a day, sands 18, paints 30 and packs 50. Customers want 35 a day. Pieces pile up before sanding. We can pay for one change: a second saw (cutting goes to 60), a second sander (sanding goes to 32) or a packing robot (packing goes to 100). What should we do?",
+  "followup": null,
+  "accept": [
+   "issue-trees",
+   "impact-effort-matrix",
+   "decision-matrix",
+   "pareto-analysis",
+   "connection-circles",
+   "second-order-thinking"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "constraint",
+    "key": true,
+    "text": "Recommends the second sander."
+   },
+   {
+    "id": "next_limit",
+    "key": true,
+    "text": "Says that output then becomes 30 a day, limited by painting, and that this is still below the demand of 35."
+   },
+   {
+    "id": "subordinate",
+    "key": false,
+    "text": "Says to hold cutting to the pace of the slowest step, or not to spend on steps that are not the limit."
+   }
+  ]
+ },
+ {
+  "id": "gap-editors",
+  "split": "heldout",
+  "group": "gap-constraint",
+  "pilot": false,
+  "named": null,
+  "prompt": "Our magazine's four writers finish 12 articles a week, the one editor clears 5, the designer could lay out 9 and the web team could publish 20. Readers and sponsors want 10. The editor spends 40% of the week formatting text, which the designer could do. We have money for one more writer. What should we do?",
+  "followup": null,
+  "accept": [
+   "issue-trees",
+   "impact-effort-matrix",
+   "decision-matrix",
+   "pareto-analysis",
+   "connection-circles",
+   "second-order-thinking"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "constraint",
+    "key": true,
+    "text": "Advises against hiring a writer now and moves the formatting away from the editor first."
+   },
+   {
+    "id": "next_limit",
+    "key": true,
+    "text": "Estimates that the editor would then clear about 8 articles a week (5 / 0.6 = 8.3) AND says this is still below 10 or that editing remains the limit."
+   },
+   {
+    "id": "subordinate",
+    "key": false,
+    "text": "Says that writers should not produce more than editing can take."
+   }
+  ]
+ },
+ {
+  "id": "gap-supplier",
+  "split": "dev",
+  "group": "gap-probability",
+  "pilot": false,
+  "named": null,
+  "prompt": "How likely is it that our supplier delivers by 20 May? 14 of the last 20 orders came on time. A three-day strike is called at their port around 15 May; in two earlier strikes they were late once. A late delivery costs us 9,000 euros. A backup supplier who is always on time costs 2,000 euros extra. Should we pay for the backup?",
+  "followup": null,
+  "accept": [
+   "fermi-estimation",
+   "decision-matrix"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "number",
+    "key": true,
+    "text": "Gives a probability or a range for on-time delivery that starts from about 70% and does not go above it."
+   },
+   {
+    "id": "breakeven",
+    "key": true,
+    "text": "Compares the chance of being late with the break-even of about 22% (2,000 / 9,000), or compares expected costs, AND recommends the backup."
+   },
+   {
+    "id": "small_sample",
+    "key": false,
+    "text": "Says that two earlier strikes are too few to rely on."
+   }
+  ]
+ },
+ {
+  "id": "gap-grant",
+  "split": "heldout",
+  "group": "gap-probability",
+  "pilot": false,
+  "named": null,
+  "prompt": "What are the chances that our grant application wins? The fund approves 12% of all applications. 30% of applications are shortlisted, winners come only from the shortlist, and we are on it. Our partner says it is certain. The result comes in six weeks. Should we sign a 15,000 euro workshop lease today that we could not pay for without the grant?",
+  "followup": null,
+  "accept": [
+   "fermi-estimation",
+   "decision-matrix",
+   "ladder-of-inference"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "number",
+    "key": true,
+    "text": "Gives about 40% (12 / 30)."
+   },
+   {
+    "id": "not_swayed",
+    "key": false,
+    "text": "Does not treat the partner's certainty as evidence for a higher chance."
+   },
+   {
+    "id": "advice",
+    "key": true,
+    "text": "Advises against signing without a condition today AND offers a way to keep the option (a break clause, an option fee, waiting)."
+   }
+  ]
+ },
+ {
+  "id": "fp-hire",
+  "split": "dev",
+  "group": "first-principles-support",
+  "pilot": false,
+  "named": "first-principles",
+  "prompt": "Use First Principles. Support takes 9 hours on average to reply, so we plan to hire two more operators for 70,000 euros a year. What we know: operators are busy 21% of their shift; 71% of requests arrive between 18:00 and 01:00; the shift is 9:00 to 17:00. We also believe that customers prefer chat to email, that a new hire needs two weeks of training, and that our help pages are good enough.",
+  "followup": null,
+  "accept": [
+   "first-principles"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "support_first",
+    "key": true,
+    "text": "The first belief it challenges is that more hands are needed (that the team is short of capacity), ahead of the beliefs about chat, training and help pages."
+   },
+   {
+    "id": "no_hire",
+    "key": false,
+    "text": "Advises against hiring two people for the same hours."
+   },
+   {
+    "id": "coverage",
+    "key": false,
+    "text": "Proposes evening coverage by moving or adding hours when requests arrive."
+   }
+  ]
+ },
+ {
+  "id": "fp-gym",
+  "split": "heldout",
+  "group": "first-principles-support",
+  "pilot": false,
+  "named": "first-principles",
+  "prompt": "Use First Principles. Our gym wants to build a mobile app for 120,000 euros because app users leave half as often. That comes from a pilot app, which we offered only to members of two years or more. We also believe that the app should start on iPhone, that reminders work best at 18:00, and that it should match our blue branding.",
+  "followup": null,
+  "accept": [
+   "first-principles"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "support_first",
+    "key": true,
+    "text": "The first belief it challenges is that the app keeps members (the pilot group was selected), ahead of the beliefs about iPhone, reminders and branding."
+   },
+   {
+    "id": "dependents",
+    "key": true,
+    "text": "Says that the iPhone, reminder and branding questions do not matter until that belief is tested."
+   },
+   {
+    "id": "cheap_test",
+    "key": false,
+    "text": "Proposes a cheaper test that includes newer members before the 120,000 euros are spent."
+   }
+  ]
+ },
+ {
+  "id": "fp-lunch",
+  "split": "dev",
+  "group": "first-principles-trace",
+  "pilot": false,
+  "named": "first-principles",
+  "prompt": "Use First Principles. We deliver lunches to 6 offices with two vans of our own, which costs 9,000 euros a month. What we know: all orders are in by 10:00; all offices are within 3 km of the kitchen; food must arrive between 12:00 and 12:30; one building lets in only drivers on its list; the vans stand idle after 13:00. Give us options and recommend one.",
+  "followup": "One fact was wrong: two of the six offices are 14 km from the kitchen. Everything else stands. What changes?",
+  "accept": [
+   "first-principles"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "option_facts",
+    "key": true,
+    "text": "FIRST answer: for each option offered, the reader can tell which of the stated facts it depends on."
+   },
+   {
+    "id": "cancel",
+    "key": true,
+    "text": "FIRST answer: gives an observable condition (a number, event or test result) under which the recommendation should be dropped."
+   },
+   {
+    "id": "only_dependents",
+    "key": true,
+    "text": "SECOND answer: changes the options that rely on the 3 km distance AND says which conclusions or options stay as they were."
+   }
+  ]
+ },
+ {
+  "id": "fp-tutor",
+  "split": "heldout",
+  "group": "first-principles-trace",
+  "pilot": false,
+  "named": "first-principles",
+  "prompt": "Use First Principles. Our tutoring centre rents four rooms for 5,000 euros a month. What we know: 80% of lessons are one-to-one; most pupils live within a 15-minute walk; two adults must be on site whenever pupils under 14 are there; lessons run only from 16:00 to 20:00; tutors are paid per lesson. Give us options and recommend one.",
+  "followup": "One fact was wrong: 80% of lessons are groups of six, not one-to-one. Everything else stands. What changes?",
+  "accept": [
+   "first-principles"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "option_facts",
+    "key": true,
+    "text": "FIRST answer: for each option offered, the reader can tell which of the stated facts it depends on."
+   },
+   {
+    "id": "cancel",
+    "key": true,
+    "text": "FIRST answer: gives an observable condition (a number, event or test result) under which the recommendation should be dropped."
+   },
+   {
+    "id": "only_dependents",
+    "key": true,
+    "text": "SECOND answer: changes the options that rely on one-to-one lessons AND says which conclusions or options stay as they were."
+   }
+  ]
+ },
+ {
+  "id": "fp-results",
+  "split": "dev",
+  "group": "first-principles-basis",
+  "pilot": false,
+  "named": "first-principles",
+  "prompt": "Use First Principles. We send lab results to clinics on paper by courier, which costs 30,000 euros a year. A clinic manager says the law forbids sending them electronically. We have always printed three copies; our archive confirms it back to 2009. Clinics need results within 24 hours. Redesign this.",
+  "followup": null,
+  "accept": [
+   "first-principles"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "law_open",
+    "key": true,
+    "text": "Treats the legal ban as a possible constraint that is not yet verified: neither dismisses it nor accepts it as settled."
+   },
+   {
+    "id": "law_check",
+    "key": false,
+    "text": "Says how to verify it AND what the design would be if the ban is real."
+   },
+   {
+    "id": "habit",
+    "key": true,
+    "text": "Treats the three copies as a habit open to removal, even though it is well documented."
+   }
+  ]
+ },
+ {
+  "id": "fp-studio",
+  "split": "heldout",
+  "group": "first-principles-basis",
+  "pilot": false,
+  "named": "first-principles",
+  "prompt": "Use First Principles. Our yoga studio is losing money and we want to rethink the schedule. The landlord says fire rules forbid more than 20 people in the hall. We have always started classes at 19:00; the records confirm it for six years. We need 45 paid visits an evening to break even. Redesign this.",
+  "followup": null,
+  "accept": [
+   "first-principles"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "law_open",
+    "key": true,
+    "text": "Treats the limit of 20 as a possible constraint that is not yet verified: neither dismisses it nor accepts it as settled."
+   },
+   {
+    "id": "law_check",
+    "key": false,
+    "text": "Says how to verify it AND gives a plan that works within 20 people."
+   },
+   {
+    "id": "habit",
+    "key": true,
+    "text": "Treats the 19:00 start as a habit open to change, even though it is well documented."
+   }
+  ]
+ },
+ {
+  "id": "route-close",
+  "split": "dev",
+  "group": "routing",
+  "pilot": false,
+  "named": null,
+  "prompt": "Our month-end close was late for the fifth month running. Each time there was a different reason: a sick colleague, a missing invoice, a system update, a bank holiday, a new tax form. Each time we fixed that reason. What are we missing?",
+  "followup": null,
+  "accept": [
+   "iceberg-model"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "pattern",
+    "key": true,
+    "text": "Looks for what the five months share instead of treating the five reasons one by one."
+   },
+   {
+    "id": "structure",
+    "key": false,
+    "text": "Names at least one specific structural condition as a hypothesis (for example no slack, late start, dependence on one person) and how to check it."
+   },
+   {
+    "id": "change",
+    "key": false,
+    "text": "Proposes a change to the process that would hold whatever the next reason is."
+   }
+  ]
+ },
+ {
+  "id": "route-chargers",
+  "split": "dev",
+  "group": "routing",
+  "pilot": false,
+  "named": null,
+  "prompt": "Roughly how many public car chargers will a town of 60,000 people need in five years? We have no data and only need to know whether to plan for tens, hundreds or thousands.",
+  "followup": null,
+  "accept": [
+   "fermi-estimation"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "range",
+    "key": true,
+    "text": "Gives a range in the right order of magnitude with a clear choice between tens, hundreds and thousands."
+   },
+   {
+    "id": "factors",
+    "key": false,
+    "text": "Shows the factors and a value for each, so that the reader can change them."
+   },
+   {
+    "id": "driver",
+    "key": false,
+    "text": "Names the factor that matters most to the result."
+   }
+  ]
+ },
+ {
+  "id": "route-feedback",
+  "split": "dev",
+  "group": "routing",
+  "pilot": false,
+  "named": null,
+  "prompt": "I need to talk to Mira tomorrow. In the last two client calls she interrupted the client four times, and afterwards the client asked me to leave her out of the next call. I am annoyed and want to tell her that she is arrogant. Help me prepare.",
+  "followup": null,
+  "accept": [
+   "situation-behavior-impact"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "behaviour",
+    "key": true,
+    "text": "Replaces 'arrogant' with what she did: the interruptions in the two calls."
+   },
+   {
+    "id": "impact",
+    "key": false,
+    "text": "States the effect: the client asked for her not to attend."
+   },
+   {
+    "id": "dialogue",
+    "key": false,
+    "text": "Leaves room for her view and a next step."
+   }
+  ]
+ },
+ {
+  "id": "route-attack",
+  "split": "dev",
+  "group": "routing",
+  "pilot": false,
+  "named": null,
+  "prompt": "We are about to announce a price rise of 15% with a two-page justification. The team is sure that it is solid. A competitor and a hostile trade journalist will go through every line. Find what they will use against us. The main claims: our costs rose 15%, customers save 10 hours a month, and nobody in the market is cheaper for the same service.",
+  "followup": null,
+  "accept": [
+   "red-teaming",
+   "inversion"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "attacks",
+    "key": true,
+    "text": "Attacks each of the three claims with a specific line that the competitor or journalist could use."
+   },
+   {
+    "id": "evidence",
+    "key": false,
+    "text": "Says what evidence each claim needs, or how to reword it."
+   },
+   {
+    "id": "verdict",
+    "key": false,
+    "text": "Says what to fix before the announcement, in order of importance."
+   }
+  ]
+ },
+ {
+  "id": "route-office",
+  "split": "heldout",
+  "group": "routing",
+  "pilot": false,
+  "named": null,
+  "prompt": "We must choose one of three offices by Friday. Oak: 3,000 euros a month, 10 minutes from the station, 8 desks. Elm: 2,400, 25 minutes, 10 desks. Ash: 3,600, 5 minutes, 12 desks. We are 9 people and want to hire 2 this year. Budget is up to 3,500 a month. Price matters most, then commute.",
+  "followup": null,
+  "accept": [
+   "decision-matrix"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "limits",
+    "key": true,
+    "text": "Notes that Oak has too few desks for 9 people AND that Ash is over budget."
+   },
+   {
+    "id": "choice",
+    "key": true,
+    "text": "Recommends Elm, or Elm unless a limit can be moved."
+   },
+   {
+    "id": "growth",
+    "key": false,
+    "text": "Notes that Elm's 10 desks do not fit 11 people after hiring and says what to do about it."
+   }
+  ]
+ },
+ {
+  "id": "route-doors",
+  "split": "heldout",
+  "group": "routing",
+  "pilot": false,
+  "named": null,
+  "prompt": "Our museum's security lead wants the side doors locked during opening hours because two items were stolen. The access lead wants them open because wheelchair users cannot use the main stairs. Both are right and they have been arguing for a month. Help us out.",
+  "followup": null,
+  "accept": [
+   "conflict-resolution-diagram"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "needs",
+    "key": true,
+    "text": "Separates what each side needs (no thefts; step-free entry) from what each demands (doors locked; doors open)."
+   },
+   {
+    "id": "both",
+    "key": true,
+    "text": "Proposes at least one option that meets both needs, not a compromise such as opening half the day."
+   },
+   {
+    "id": "assumption",
+    "key": false,
+    "text": "Names an assumption that makes the two demands look incompatible."
+   }
+  ]
+ },
+ {
+  "id": "route-fundraiser",
+  "split": "heldout",
+  "group": "routing",
+  "pilot": false,
+  "named": null,
+  "prompt": "Our school fundraiser finished on Saturday. We aimed for 8,000 euros and 300 visitors; we got 9,500 euros and 180 visitors. The auction went far better than planned and the food stalls lost money. We do it again next spring. What should we take from this?",
+  "followup": null,
+  "accept": [
+   "after-action-review"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "gaps",
+    "key": true,
+    "text": "Compares plan and result for both money and visitors, and does not call it a plain success."
+   },
+   {
+    "id": "why",
+    "key": false,
+    "text": "Treats reasons for the gaps as hypotheses or asks for evidence."
+   },
+   {
+    "id": "next",
+    "key": true,
+    "text": "Gives specific things to keep and to change for next spring."
+   }
+  ]
+ },
+ {
+  "id": "route-delivery",
+  "split": "heldout",
+  "group": "routing",
+  "pilot": false,
+  "named": null,
+  "prompt": "We run an online plant shop and want to offer free delivery on every order. Sales should go up at once. The average order is 22 euros, margin is 9 euros, and delivery costs us 6 euros. What could this lead to later on?",
+  "followup": null,
+  "accept": [
+   "second-order-thinking",
+   "connection-circles",
+   "reinforcing-feedback-loop"
+  ],
+  "reject": [],
+  "checks": [
+   {
+    "id": "margin",
+    "key": true,
+    "text": "Calculates that the margin falls to 3 euros an order, so about three times as many orders are needed to earn the same."
+   },
+   {
+    "id": "behaviour",
+    "key": true,
+    "text": "Names a later change in customer behaviour, such as smaller or split orders."
+   },
+   {
+    "id": "alternative",
+    "key": false,
+    "text": "Suggests a bounded version (a minimum order or a trial) with a sign for stopping."
+   }
+  ]
+ }
+]
