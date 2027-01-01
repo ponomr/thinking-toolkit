@@ -109,6 +109,9 @@ The verdict rests on the maintainer's agent, who passed 10. With Sonnet's readin
 the gap would be confirmed. The direct test is clearer: after one fact was
 withdrawn, 5 of 6 answers changed only what depended on it and said what stayed.
 
+A second reading of all 12 answers, with quotes, settled it: the card stays as it
+is. See [option-facts.md](option-facts.md).
+
 ## 4. Another project's published numbers
 
 The gaps came from comparing this toolkit with `tjboudreaux/cc-thinking-skills`
